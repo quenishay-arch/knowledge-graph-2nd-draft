@@ -1,0 +1,255 @@
+{
+  "grade": "P1",
+  "source_file": "NTP3E_2AU4.pdf",
+  "document_unit_number": "10",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 29,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 30,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 31,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 32,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 32,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Cultures of the world",
+        "SKILLS: Understanding the main idea of a paragraph, Listening for options, Talking about personal experiences, Using informal language, Using phrasal verbs",
+        "Warming up activities",
+        "Reading section with Text 1 (Promotional web page), Text 2 (Personal email), Text 3 (Travel guide)",
+        "Comprehension questions for Text 1",
+        "Pages numbered 94-97 within a single module/unit"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "10",
+      "filename_grade_hint": "2A",
+      "filename_unit_hint": "4",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Source image shows textbook pages 94-97 for what appears to be Secondary 4 English",
+        "Module title: 'Cultures of the world'",
+        "Skills listed include 'Understanding the main idea of a paragraph'",
+        "Page numbers 94, 95, 96, 97 shown",
+        "No explicit grade label, publisher, series code, or unit number visible on these pages",
+        "No table of contents or unit list visible on these pages, only module name shown",
+        "Filename suggests this could be related to grade 4 secondary material based on layout and content complexity",
+        "School level appears to be secondary based on vocabulary and grammar content (phrasal verbs, present continuous for arrangements)",
+        "'4' appears on top corner of first page - likely page number, not grade label. However the level of English suggests secondary level.",
+        "source code from filename: NTP3E",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 2A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P1",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 2A",
+      "content evidence inferred level: P1"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "10"
+  },
+  "extractions": [
+    {
+      "unit_title": "Document",
+      "grammar_points": [
+        "Adverbs of sequence",
+        "Using the simple present tense to talk about timetables and schedules",
+        "Using the present continuous tense to talk about arrangements and plans"
+      ],
+      "vocabulary_themes": [
+        "Words about travelling",
+        "At the airport",
+        "Phrasal verbs (related to transport and travelling)"
+      ],
+      "vocabulary_words": [
+        "accommodation",
+        "check in",
+        "jet lag",
+        "sightseeing",
+        "time zone",
+        "attractions",
+        "guided tour",
+        "motion sickness",
+        "take off",
+        "travel agency",
+        "baggage reclaim",
+        "boarding pass",
+        "check-in desk",
+        "direct flight",
+        "duty-free shops",
+        "hand luggage",
+        "passport",
+        "stopover",
+        "look forward to",
+        "set off",
+        "sleep over",
+        "take off",
+        "drop off",
+        "get away",
+        "get back",
+        "get off",
+        "get on"
+      ],
+      "language_skills": [
+        "Reading",
+        "Speaking",
+        "Writing",
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 1,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}

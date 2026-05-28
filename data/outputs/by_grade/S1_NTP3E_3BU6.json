@@ -1,0 +1,242 @@
+{
+  "grade": "S1",
+  "source_file": "NTP3E_3BU6.pdf",
+  "document_unit_number": "6",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 29,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 30,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 31,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 32,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 32,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Nature and environment",
+        "Warming up activities (True/False, skim/scan)",
+        "4 texts about environmental problems (encyclopedia entry, infographic, problem-solution essay, magazine article)",
+        "Comprehension questions following each text",
+        "Vocabulary and grammar sections listed (Conditional sentences, Gerunds, etc.)"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "6",
+      "filename_grade_hint": "3B",
+      "filename_unit_hint": "6",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Cover shows '6' (likely grade or level)",
+        "Module: Nature and environment",
+        "Skills list for the unit",
+        "Warming up activities on climate change",
+        "Texts about environmental problems",
+        "Reading passages on pages 36-40",
+        "Comprehension questions following texts",
+        "No explicit publisher name visible",
+        "No explicit textbook series shown",
+        "No unit number explicitly stated on cover/header",
+        "No semester_or_book information",
+        "No source code visible",
+        "No grade label like 'Primary', 'P3', etc.",
+        "source code from filename: NTP3E",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 3B"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "S1",
+    "level_confidence": 0.5236842105263158,
+    "level_evidence": [
+      {
+        "evidence": "Conditional sentences about unfulfilled past situations (type 3)",
+        "suggested_level": "S1",
+        "confidence": 0.9100000000000001
+      },
+      {
+        "evidence": "Environmental problems",
+        "suggested_level": "P4",
+        "confidence": 0.75
+      },
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [
+      "Inferred level does not align with cross-unit grammar signals."
+    ],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 3B",
+      "content evidence inferred level: S1",
+      "Inferred level does not align with cross-unit grammar signals."
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "6"
+  },
+  "extractions": [
+    {
+      "unit_title": "A climate emergency",
+      "grammar_points": [
+        "Conditional sentences about unfulfilled past situations (type 3)",
+        "Using if only/wish",
+        "Gerunds and to-infinitives"
+      ],
+      "vocabulary_themes": [
+        "Environmental problems",
+        "Sustainable living"
+      ],
+      "vocabulary_words": [],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 1,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}

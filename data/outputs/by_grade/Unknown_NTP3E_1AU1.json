@@ -1,0 +1,109 @@
+{
+  "grade": "Unknown",
+  "source_file": "NTP3E_1AU1.pdf",
+  "document_unit_number": "1",
+  "total_units_detected": 1,
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Page 1 shows 'Module: Getting along with others' with a table of contents structure (Reading, Vocabulary, Grammar, Skills sections)",
+        "Content flows from a module title through warming up activities, reading skill instruction, and multiple texts (photo journal, personal description, blog entry) within one continuous document",
+        "The pagination (1, 3, 4, 5) suggests a coherent unit or module rather than a full textbook or single worksheet"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "1",
+      "filename_grade_hint": "1A",
+      "filename_unit_hint": "1",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Cover page titled 'Reading' with module label: 'Module: Getting along with others'",
+        "Table of contents shows: '1 Photo journal', '2 Personal description', '3 Blog entry'",
+        "Filename/header shows '1' (possible grade/page hint)",
+        "source code from filename: NTP3E",
+        "filename token ignored as ambiguous: 1A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "Unknown",
+    "level_confidence": 0.0,
+    "level_evidence": [],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1A"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "1"
+  },
+  "extractions": [
+    {
+      "unit_title": "Nice to meet you!",
+      "grammar_points": [
+        "Simple present tense",
+        "Definite and indefinite articles",
+        "Adverbs of frequency",
+        "Personal pronouns",
+        "Verb to be",
+        "Yes/No questions in the simple present tense"
+      ],
+      "vocabulary_themes": [
+        "Describing appearance",
+        "Describing personality"
+      ],
+      "vocabulary_words": [
+        "energetic",
+        "caring",
+        "smart",
+        "friendly",
+        "cheerful",
+        "sensitive",
+        "bossy",
+        "independent",
+        "wild",
+        "talkative",
+        "shy",
+        "curious",
+        "easy-going",
+        "kind",
+        "chubby",
+        "fringe",
+        "glasses",
+        "ponytail",
+        "curly hair",
+        "wavy hair",
+        "straight hair",
+        "slim",
+        "fair",
+        "round face",
+        "sibling",
+        "attention",
+        "subscribers",
+        "neighbours",
+        "experiments"
+      ],
+      "language_skills": [
+        "Reading",
+        "Vocabulary",
+        "Grammar",
+        "Listening",
+        "Speaking",
+        "Writing",
+        "Skimming and scanning",
+        "Listening for descriptions of people",
+        "Making eye contact",
+        "Describing people",
+        "Understanding parts of speech"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "grade": "P2",
+  "source_file": "NTP3E_1AU1.pdf",
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "The snippet shows a structured unit titled 'Module: Getting along with others' with numbered sections: 'READING' (Photo journal, Personal description, Blog entry), 'VOCABULARY', 'GRAMMAR', 'SKILLS', 'Warming up', and sequential activities like 'Activity 1' and 'Activity 2'",
+        "Includes 'Before you read' with a 'Reading skill: Skimming and scanning' box, followed by page-specific texts (Text 1 p. 4, Text 2 p. 6, Text 3 p. 8) and comprehension questions — typical of a single textbook unit, not a full textbook, workbook, or assessment"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "semester_or_book": "",
+      "school_level": "unknown",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "No cover page, header, or table of contents visible — only sample lesson pages from a module titled 'Getting along with others'",
+        "No explicit grade label, publisher name, textbook series, or semester/book info present in the provided content"
+      ]
+    },
+    "inferred_level": "P2",
+    "level_confidence": 0.7,
+    "level_evidence": [
+      {
+        "evidence": "Simple present tense",
+        "suggested_level": "P2",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Adverbs of frequency",
+        "suggested_level": "P4",
+        "confidence": 0.7
+      }
+    ],
+    "consistency_issues": []
+  },
+  "extractions": [
+    {
+      "unit_title": "Getting along with others",
+      "grammar_points": [
+        "Simple present tense",
+        "Definite and indefinite articles",
+        "Adverbs of frequency",
+        "Personal pronouns"
+      ],
+      "vocabulary_themes": [
+        "Describing appearance",
+        "Describing personality"
+      ],
+      "vocabulary_words": [
+        "bossy",
+        "cheerful",
+        "curious",
+        "easy-going",
+        "energetic",
+        "kind",
+        "shy",
+        "talkative",
+        "sibling",
+        "independent",
+        "attention",
+        "fair",
+        "fit",
+        "pigtails",
+        "side part",
+        "well-built",
+        "adventurous",
+        "creative",
+        "anxious",
+        "friendly",
+        "clever",
+        "relaxed",
+        "confident",
+        "sociable"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening"
+      ],
+      "start_page": 1,
+      "end_page": 28
+    }
+  ]
+}

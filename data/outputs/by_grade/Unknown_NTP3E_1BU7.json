@@ -1,0 +1,106 @@
+{
+  "grade": "Unknown",
+  "source_file": "NTP3E_1BU7.pdf",
+  "document_unit_number": "7",
+  "total_units_detected": 1,
+  "document_analysis": {
+    "document_type": {
+      "document_type": "full_textbook",
+      "evidence": [
+        "Module: Wonderful things and people",
+        "SKILLS: Identifying the main theme, Understanding and following directions, Using appropriate intonation, Describing places",
+        "READING: 1 Itinerary, 2 Blog entry, 3 Hotel review",
+        "VOCABULARY: • Types of transport • Places in a city",
+        "GRAMMAR: • Order of adjectives • Imperatives • Prepositions of movement and transport",
+        "Activity 1",
+        "Before you read: Reading skill: Identifying the main theme",
+        "Activity 2: Your teacher wants you to study the reading texts before class",
+        "Text 1 (p. 68)",
+        "Text 2 (p. 70)",
+        "Text 3 (p. 72)",
+        "Comprehension",
+        "pages 68, 70 and 72"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "7",
+      "filename_grade_hint": "1B",
+      "filename_unit_hint": "7",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Unit number '7' shown at top left",
+        "Module title: 'Wonderful things and people'",
+        "Content appears to be English textbook for Hong Kong, but grade/school level not explicitly stated",
+        "source code from filename: NTP3E",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 1B"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "Unknown",
+    "level_confidence": 0.0,
+    "level_evidence": [],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1B"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "7"
+  },
+  "extractions": [
+    {
+      "unit_title": "Exploring my city",
+      "grammar_points": [
+        "Order of adjectives",
+        "Imperatives",
+        "Prepositions of movement and transport"
+      ],
+      "vocabulary_themes": [
+        "Types of transport",
+        "Places in a city"
+      ],
+      "vocabulary_words": [
+        "aeroplane",
+        "cable car",
+        "double-decker bus",
+        "ferry",
+        "Light Rail",
+        "minibus",
+        "MTR",
+        "private car",
+        "taxi",
+        "tram",
+        "beach",
+        "country park",
+        "hotel",
+        "market",
+        "museum",
+        "outlying island",
+        "pier",
+        "public housing estate",
+        "village",
+        "waterfront park"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Vocabulary building",
+        "Identifying the main theme",
+        "Understanding and following directions",
+        "Using appropriate intonation",
+        "Describing places"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

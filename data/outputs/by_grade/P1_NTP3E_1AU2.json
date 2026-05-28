@@ -1,0 +1,249 @@
+{
+  "grade": "P1",
+  "source_file": "NTP3E_1AU2.pdf",
+  "document_unit_number": "3",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 29,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 30,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 31,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 32,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 32,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Study, school life and work",
+        "READING 1 Poem 2 Vlog transcript 3 Article",
+        "VOCABULARY • School places and facilities • Subjects and school clubs",
+        "GRAMMAR • Present continuous tense • There is and There are • Wh-questions • Prepositions of place",
+        "Warming up Activity 1 How do you feel about school clubs? Complete the survey.",
+        "Reading Text 1 Poem",
+        "Comprehension Comprehension 1 Read the poem and answer the questions."
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "3",
+      "filename_grade_hint": "1A",
+      "filename_unit_hint": "2",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Cover page shows '2' (grade?)",
+        "Module: Study, school life and work",
+        "No explicit grade label, publisher, series code, semester or book number found",
+        "No unit number on visible pages",
+        "No table of contents showing full unit list",
+        "School level uncertain from content; mentions school life, typical of primary or lower secondary, cannot confirm without other cues.",
+        "source code from filename: NTP3E",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 1A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P1",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1A",
+      "content evidence inferred level: P1"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "3"
+  },
+  "extractions": [
+    {
+      "unit_title": "No place like school",
+      "grammar_points": [
+        "Present continuous tense",
+        "There is and There are",
+        "Wh-questions",
+        "Prepositions of place"
+      ],
+      "vocabulary_themes": [
+        "School places and facilities",
+        "Subjects and school clubs"
+      ],
+      "vocabulary_words": [
+        "canteen",
+        "computer room",
+        "cookery room",
+        "general office",
+        "gym",
+        "library",
+        "outdoor playground",
+        "school hall",
+        "science lab",
+        "tuck shop",
+        "Art Club",
+        "Astronomy Club",
+        "Chess Club",
+        "Dance Club",
+        "Drama Club",
+        "Environment Club",
+        "Photography Club",
+        "Sports Club",
+        "ICT",
+        "Maths",
+        "PE",
+        "Science",
+        "Visual Arts"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 1,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}

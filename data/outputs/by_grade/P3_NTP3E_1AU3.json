@@ -1,0 +1,231 @@
+{
+  "grade": "P3",
+  "source_file": "NTP3E_1AU3.pdf",
+  "document_unit_number": "3",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 28,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Title page shows 'Module: Teenage life' with a sub-unit 'A foodie’s world'",
+        "Contains multiple activities (Warming up, Before you read, Reading, Comprehension) within one thematic unit",
+        "Includes Reading skill: Understanding steps in instructions, focused on one recipe text",
+        "Pages 66–69 form a cohesive portion of a larger module"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "3",
+      "filename_grade_hint": "1A",
+      "filename_unit_hint": "3",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "\"A foodie's world\" - Module: Teenage life",
+        "Skills list includes reading, vocabulary, grammar for what appears to be secondary level",
+        "No explicit grade label, publisher, series, source code, semester, or unit number visible on extracted pages",
+        "Units/modules not explicitly listed as numbered units - only module title 'Teenage life' shown",
+        "school_level not clearly indicated but content suggests secondary (teenage life theme)",
+        "No unit_number visible on provided pages",
+        "source code from filename: NTP3E",
+        "front matter term: teenage",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 1A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P3",
+    "level_confidence": 0.2,
+    "level_evidence": [],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1A",
+      "content evidence inferred level: P3"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "3"
+  },
+  "extractions": [
+    {
+      "unit_title": "A foodie’s world",
+      "grammar_points": [
+        "Simple past tense",
+        "Quantity words",
+        "Countable and uncountable nouns",
+        "Talking about quantities"
+      ],
+      "vocabulary_themes": [
+        "Preparing food",
+        "Describing food"
+      ],
+      "vocabulary_words": [
+        "drizzle",
+        "grill",
+        "knead",
+        "mash",
+        "melt",
+        "spread",
+        "bake",
+        "boil",
+        "chop",
+        "deep-fry",
+        "mix",
+        "peel",
+        "steam",
+        "stir-fry",
+        "whisk",
+        "bitter",
+        "bland",
+        "creamy",
+        "crispy",
+        "juicy",
+        "salty",
+        "savoury",
+        "sour",
+        "spicy",
+        "sweet"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Understanding steps in instructions",
+        "Listening for sequence",
+        "Making suggestions",
+        "Talking about personal experiences",
+        "Using compound nouns"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

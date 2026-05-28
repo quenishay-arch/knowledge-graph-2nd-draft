@@ -1,0 +1,89 @@
+{
+  "grade": "S2",
+  "source_file": "NTP3E_2AU1.pdf",
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Teenage life",
+        "Reading: 1 Discussion forum posts, 3 Comments, 2 Leaflet, 4 Shop reviews",
+        "VOCABULARY: Types of shops, Words about shopping",
+        "GRAMMAR: Comparative and superlative adjectives, Conditional sentences about possible situations (type 1), Making comparisons",
+        "SKILLS: Identifying opinions and preferences, Listening for similarities and differences, Using word stress, Using persuasive language, Using collocations about shopping",
+        "Activity 1 Your friend has sent you a quiz about shopping. Do the quiz.",
+        "Activity 2 Your teacher has asked you some questions about the texts on pages 4, 6 and 8."
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "1",
+      "filename_grade_hint": "2A",
+      "filename_unit_hint": "1",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Cover/header shows 'Module: Teenage life' suggesting secondary-level content",
+        "Table of contents-like section shows 'Module: Teenage life' with 'Let's go shopping!' theme",
+        "Grammar includes 'Conditional sentences about possible situations (type 1)' which is typical for secondary level",
+        "Topics like comparative/superlative adjectives, persuasive language, and shopping vocabulary appropriate for secondary students",
+        "source code from filename: NTP3E",
+        "filename ambiguous token resolved by school_level: 2A -> S2"
+      ]
+    },
+    "inferred_level": "S2",
+    "level_confidence": 0.75,
+    "level_evidence": [],
+    "consistency_issues": [
+      "Inferred level does not align with cross-unit grammar signals."
+    ]
+  },
+  "extractions": [
+    {
+      "unit_title": "Teenage life",
+      "grammar_points": [
+        "Comparative and superlative adjectives",
+        "Conditional sentences about possible situations (type 1)",
+        "Making comparisons"
+      ],
+      "vocabulary_themes": [
+        "Types of shops",
+        "Words about shopping"
+      ],
+      "vocabulary_words": [
+        "bakery",
+        "convenience store",
+        "drugstore",
+        "florist's",
+        "sports shop",
+        "boutique",
+        "department store",
+        "electronics shop",
+        "jewellery shop",
+        "supermarket",
+        "checkout",
+        "credit card",
+        "delivery",
+        "discount",
+        "exchange",
+        "promotion",
+        "receipt",
+        "return",
+        "self-service",
+        "shopping cart"
+      ],
+      "language_skills": [
+        "Reading",
+        "Listening",
+        "Speaking",
+        "Writing"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

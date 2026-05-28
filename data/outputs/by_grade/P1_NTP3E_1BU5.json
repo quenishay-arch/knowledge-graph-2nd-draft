@@ -1,0 +1,218 @@
+{
+  "grade": "P1",
+  "source_file": "NTP3E_1BU5.pdf",
+  "document_unit_number": "5",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 28,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Cultures of the world",
+        "Skills: Identifying the main idea of a text, Listening for opinions, Beginning and ending an individual presentation, Writing an effective event description, Using words ending in -al and -le",
+        "Contents: Reading (Song lyrics, Promotional web page, Discussion forum posts), Vocabulary (Festive foods, Festive activities), Grammar (Simple future tense, Gerunds and to-infinitives, Talking about the future with be going to)",
+        "Includes Warming up, Before you read, Reading, Comprehension sections within a single module"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "5",
+      "filename_grade_hint": "1B",
+      "filename_unit_hint": "5",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Module: Cultures of the world (secondary-level thematic module)",
+        "Skills include presentation and writing activities typical of secondary English curriculum",
+        "No explicit grade label on visible pages",
+        "source code from filename: NTP3E",
+        "filename token ignored as ambiguous: 1B"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P1",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1B",
+      "content evidence inferred level: P1"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "5"
+  },
+  "extractions": [
+    {
+      "unit_title": "Time to celebrate!",
+      "grammar_points": [
+        "Simple future tense",
+        "Gerunds and to-infinitives",
+        "Talking about the future with be going to"
+      ],
+      "vocabulary_themes": [
+        "Festive foods",
+        "Festive activities"
+      ],
+      "vocabulary_words": [
+        "glutinous rice balls",
+        "ping on bun",
+        "roast turkey",
+        "turnip cake",
+        "mooncake",
+        "rice dumplings",
+        "sweets",
+        "vegetarian food",
+        "buy peach blossoms",
+        "exchange gifts",
+        "sweep family graves",
+        "watch dragon boat races",
+        "carry lanterns",
+        "have a reunion dinner",
+        "watch a parade",
+        "watch fireworks"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "grade": "P2",
+  "source_file": "p3b.pdf",
+  "document_analysis": {
+    "document_type": {
+      "document_type": "full_textbook",
+      "evidence": [
+        "Contents listing multiple units (Units 1–3) under 'Module: Places and activities'",
+        "Includes vocabulary, language structures, text types, main task, phonics for each unit",
+        "'Open English, Primary 1–6 was developed by Hong Kong Metropolitan University' and 'includes student books and teacher’s books'",
+        "Contains appendix with self-assessment, irregular verbs, vocabulary list, useful web links",
+        "ISBN: 978-988-8238-30-9, first edition published in 2015",
+        "Includes 'Pre-reading' and full unit content (Unit 1: A shopping day) with page numbers"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "3B",
+      "publisher": "Hong Kong Metropolitan University",
+      "textbook_series": "Open English",
+      "semester_or_book": "3B",
+      "school_level": "primary",
+      "units_explicitly_listed": true,
+      "evidence": [
+        "Cover page shows '3B' and 'PRIMARY THREE'",
+        "Publisher info: 'Hong Kong Metropolitan University' and 'Open Textbooks for Hong Kong Project'",
+        "Textbook series name: 'Open English, Primary 1–6'",
+        "Explicit label: '3B' - appears on cover and header",
+        "School level: 'Primary' stated on cover",
+        "Units 1–3 explicitly listed in Contents: 'A shopping day', 'Be helpful', 'Ming's busy week'",
+        "'Open English, Primary 1–6 was developed by Hong Kong Metropolitan University'"
+      ]
+    },
+    "inferred_level": "P2",
+    "level_confidence": 0.5333333333333333,
+    "level_evidence": [
+      {
+        "evidence": "simple past tense to talk about past events",
+        "suggested_level": "P4",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Simple present",
+        "suggested_level": "P2",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Present continuous (is/am/are)",
+        "suggested_level": "P3",
+        "confidence": 0.7
+      }
+    ],
+    "consistency_issues": []
+  },
+  "extractions": [
+    {
+      "unit_title": "A shopping day",
+      "grammar_points": [
+        "Use formulaic expressions to get attention.",
+        "Use 'where' to ask for locations.",
+        "Use imperatives to give directions.",
+        "Use 'opposite', 'beside' and 'between' to talk about positions."
+      ],
+      "vocabulary_themes": [
+        "shops and items"
+      ],
+      "vocabulary_words": [
+        "a boutique",
+        "a shoe shop",
+        "a music shop",
+        "a computer shop",
+        "a sports shop",
+        "a sweater",
+        "a CD",
+        "a laptop computer",
+        "sports shoes"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 1,
+      "end_page": 30
+    },
+    {
+      "unit_title": "Unit 1",
+      "grammar_points": [
+        "formulaic expressions to get attention",
+        "imperatives to give directions",
+        "'opposite', 'beside' and 'between' to talk about positions",
+        "formulaic expressions to request help",
+        "simple past tense to talk about past events",
+        "reporting verbs in direct speech"
+      ],
+      "vocabulary_themes": [
+        "shops and items",
+        "helping people"
+      ],
+      "vocabulary_words": [],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Phonics"
+      ],
+      "start_page": 31,
+      "end_page": 31
+    },
+    {
+      "unit_title": "Unit 3",
+      "grammar_points": [
+        "Simple present",
+        "Present continuous (is/am/are)",
+        "Simple past",
+        "Irregular verbs"
+      ],
+      "vocabulary_themes": [
+        "Activities"
+      ],
+      "vocabulary_words": [
+        "was/were",
+        "brought",
+        "bought",
+        "did",
+        "drew",
+        "ate",
+        "fell",
+        "found",
+        "flew",
+        "got",
+        "gave",
+        "went",
+        "had",
+        "hid",
+        "made",
+        "met",
+        "read",
+        "rode",
+        "said",
+        "saw",
+        "sang",
+        "sat",
+        "slept",
+        "swam",
+        "told",
+        "wrote"
+      ],
+      "language_skills": [
+        "Speaking",
+        "Reading",
+        "Writing",
+        "Phonics"
+      ],
+      "start_page": 32,
+      "end_page": 33
+    },
+    {
+      "unit_title": "Unit 1",
+      "grammar_points": [],
+      "vocabulary_themes": [
+        "shops"
+      ],
+      "vocabulary_words": [
+        "boutique",
+        "shoe shop",
+        "music shop",
+        "computer shop",
+        "sports shop",
+        "sweater",
+        "CD",
+        "laptop computer",
+        "sports shoe"
+      ],
+      "language_skills": [],
+      "start_page": 34,
+      "end_page": 36
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "grade": "P1",
+  "source_file": "NTP3E_1AU1.pdf",
+  "document_unit_number": "1",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 28,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "workbook",
+      "evidence": [
+        "The snippet shows numbered activities (Activity 1, Activity 2), comprehension questions with multiple-choice options, and structured reading tasks (skimming and scanning practice)",
+        "Contains 'Warming up' activity, 'Before you read' skill instruction, and 'Comprehension' sections with answer choices, typical of a workbook format"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "1",
+      "filename_grade_hint": "1A",
+      "filename_unit_hint": "1",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Module: Getting along with others",
+        "Nice to meet you!",
+        "Textbook page shows skills, vocabulary, grammar table of contents style layout",
+        "No explicit grade, publisher, series, source code, semester_or_book, unit_number found on these pages.",
+        "source code from filename: NTP3E",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 1A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P1",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Phonics?",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1A",
+      "content evidence inferred level: P1"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "1"
+  },
+  "extractions": [
+    {
+      "unit_title": "Document",
+      "grammar_points": [
+        "Simple present tense",
+        "Definite and indefinite articles",
+        "Adverbs of frequency",
+        "Personal pronouns"
+      ],
+      "vocabulary_themes": [
+        "Describing appearance",
+        "Describing personality"
+      ],
+      "vocabulary_words": [
+        "wavy",
+        "curly",
+        "straight",
+        "chubby",
+        "slim",
+        "fair",
+        "round",
+        "fringe",
+        "glasses",
+        "ponytail",
+        "bossy",
+        "cheerful",
+        "curious",
+        "easy-going",
+        "energetic",
+        "kind",
+        "shy",
+        "talkative",
+        "wild",
+        "sensitive",
+        "independent",
+        "adventurous",
+        "creative",
+        "anxious",
+        "friendly",
+        "clever",
+        "confident",
+        "sociable",
+        "relaxed"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Skimming and scanning",
+        "Listening for descriptions of people",
+        "Making eye contact",
+        "Describing people",
+        "Understanding parts of speech",
+        "Phonics?"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

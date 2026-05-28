@@ -1,0 +1,263 @@
+{
+  "grade": "P1",
+  "source_file": "NTP3E_1AU4.pdf",
+  "document_unit_number": "4",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 29,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 30,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 31,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 32,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 32,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "The snippet includes a 'Module: Wonderful things and people' header with a unit number '4' and covers multiple skills (reading, vocabulary, grammar) within one thematic unit",
+        "Contains warming up activities, reading texts, and comprehension questions all focused on the same topic 'All about pets'",
+        "The content includes multiple text types (social media post, short story, news article) and associated exercises but appears to be a self-contained section of a larger textbook rather than a full textbook itself"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "4",
+      "filename_grade_hint": "1A",
+      "filename_unit_hint": "4",
+      "school_level": "unknown",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Module: Wonderful things and people",
+        "All about pets",
+        "Page 94 shows module title and skills list",
+        "No explicit grade label found in the visible pages",
+        "No publisher name visible in these pages",
+        "No textbook series name visible",
+        "No source code visible",
+        "No semester/book info visible",
+        "No unit number visible",
+        "Units/modules not explicitly listed with numbers - only one module shown ('Wonderful things and people')",
+        "Based on content complexity likely primary school level (e.g., pet vocabulary, simple grammar)",
+        "source code from filename: NTP3E",
+        "filename token ignored as ambiguous: 1A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P1",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      },
+      {
+        "evidence": "Using the five senses",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1A",
+      "content evidence inferred level: P1"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "4"
+  },
+  "extractions": [
+    {
+      "unit_title": "All about pets",
+      "grammar_points": [
+        "Demonstrative adjectives and demonstrative pronouns",
+        "Using and, but and or",
+        "Prepositions of time",
+        "Using from … to and between … and"
+      ],
+      "vocabulary_themes": [
+        "Parts of animals",
+        "Caring for animals",
+        "Sound words"
+      ],
+      "vocabulary_words": [
+        "beak",
+        "claw",
+        "feathers",
+        "fin",
+        "fur",
+        "paw",
+        "scales",
+        "tail",
+        "whiskers",
+        "wings",
+        "brush",
+        "exercise",
+        "fleas",
+        "overfeed",
+        "treats",
+        "trim",
+        "vet",
+        "woof",
+        "purr",
+        "growl",
+        "moo",
+        "oink",
+        "baa",
+        "miaow",
+        "squeak",
+        "tweet"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics",
+        "Guessing the meaning of words",
+        "Listening for facts",
+        "Saying -ed endings",
+        "Using the five senses",
+        "Understanding sound words"
+      ],
+      "start_page": 1,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "grade": "P1",
+  "source_file": "NTP3E_1AU3.pdf",
+  "document_unit_number": "3",
+  "total_units_detected": 1,
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Teenage life",
+        "Topic: 'A foodie’s world'",
+        "Contains a table of contents listing skills, reading, vocabulary, grammar for this module",
+        "Warming up activities (Activity 1, 2, 3) on pages 66-67",
+        "Reading section (Text 1 - Recipe) on pages 68-69 with comprehension questions",
+        "The snippet represents one thematic unit within a larger textbook/workbook"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "RaC",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "3",
+      "unit_number": "3",
+      "filename_grade_hint": "1A",
+      "filename_unit_hint": "3",
+      "school_level": "secondary",
+      "units_explicitly_listed": true,
+      "evidence": [
+        "Cover header shows '3' at top left",
+        "Unit number '3' visible at top left",
+        "Module: 'Teenage life'",
+        "Textbook series code 'RaC' on page 68 text",
+        "Publisher 'RaC' shown in text (RaC Home Economics)",
+        "Skills, Reading, Vocabulary, Grammar sections listed indicating a unit overview",
+        "Unit/module structure with learning objectives listed",
+        "source code from filename: NTP3E",
+        "filename token ignored as ambiguous: 1A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P1",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.7
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1A",
+      "content evidence inferred level: P1"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "3"
+  },
+  "extractions": [
+    {
+      "unit_title": "A foodie's world",
+      "grammar_points": [
+        "Simple past tense",
+        "Quantity words",
+        "Countable and uncountable nouns",
+        "Talking about quantities"
+      ],
+      "vocabulary_themes": [
+        "Preparing food",
+        "Describing food"
+      ],
+      "vocabulary_words": [
+        "bubble tea",
+        "egg waffles",
+        "egg tarts",
+        "stinky tofu",
+        "curry fish balls",
+        "steamed rice rolls",
+        "drizzle",
+        "grill",
+        "knead",
+        "mash",
+        "melt",
+        "spread",
+        "bake",
+        "boil",
+        "chop",
+        "deep-fry",
+        "grill",
+        "mix",
+        "peel",
+        "steam",
+        "stir-fry",
+        "whisk",
+        "bitter",
+        "bland",
+        "creamy",
+        "crispy",
+        "juicy",
+        "salty",
+        "savoury",
+        "sour",
+        "spicy",
+        "sweet"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

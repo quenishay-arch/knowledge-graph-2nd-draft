@@ -1,0 +1,121 @@
+{
+  "grade": "Unknown",
+  "source_file": "NTP3E_1BU6.pdf",
+  "document_unit_number": "6",
+  "total_units_detected": 1,
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Leisure and entertainment",
+        "Reading skill: Following the order of events",
+        "Activity 1, 2, 3",
+        "Text 1 Poster",
+        "Comprehension questions appear after the reading text",
+        "Content spans about 6 pages (30–35) suggesting a unit from a textbook"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "6",
+      "filename_grade_hint": "1B",
+      "filename_unit_hint": "6",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "\"Module: Leisure and entertainment\" on page header",
+        "\"6\" shown as unit number on page 30",
+        "\"Get moving\" unit title",
+        "Sports-themed content and vocabulary/grammar sections",
+        "Publisher not visible on provided pages",
+        "No explicit grade label found",
+        "No textbook series name found",
+        "No source code shown",
+        "No semester/book indicator",
+        "No school_level explicitly stated",
+        "Units not explicitly listed as a ToC; module shown but not unit list",
+        "Filename could not be assessed from image content alone",
+        "Unit number '6' explicitly shown on pages",
+        "Grade level not explicitly stated in provided text",
+        "No publisher information visible",
+        "No textbook series name present",
+        "No source code shown on pages",
+        "No semester or book number indicated",
+        "School level not explicitly stated in content",
+        "Units/modules not explicitly listed in a table of contents format; only module name shown",
+        "Evidence: 'Module: Leisure and entertainment' header, '6' at top of pages",
+        "Evidence: 'Get moving' as unit title",
+        "Evidence: 'Activity 1', 'Activity 2', 'Activity 3' structure typical of secondary textbooks but could also be primary upper",
+        "Evidence: No explicit grade label like P3, Primary 3, S1, Secondary 1 etc.",
+        "source code from filename: NTP3E",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 1B"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "Unknown",
+    "level_confidence": 0.0,
+    "level_evidence": [],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1B"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "6"
+  },
+  "extractions": [
+    {
+      "unit_title": "Get moving",
+      "grammar_points": [
+        "Adjectives ending in -ed and -ing",
+        "Possessive adjectives and possessive pronouns",
+        "Possessive form",
+        "Adverbs of manner"
+      ],
+      "vocabulary_themes": [
+        "Sports equipment and facilities",
+        "People in sports"
+      ],
+      "vocabulary_words": [
+        "bat",
+        "goal",
+        "mat",
+        "pitch",
+        "running track",
+        "court",
+        "ice rink",
+        "net",
+        "racket",
+        "swimming pool",
+        "athlete",
+        "champion",
+        "leader",
+        "player",
+        "referee",
+        "coach",
+        "competitor",
+        "opponent",
+        "record holder",
+        "spectator"
+      ],
+      "language_skills": [
+        "Reading",
+        "Listening",
+        "Speaking",
+        "Writing",
+        "Following the order of events",
+        "Listening for gist",
+        "Expressing opinions",
+        "Recounting events",
+        "Using action verbs"
+      ],
+      "start_page": 1,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}

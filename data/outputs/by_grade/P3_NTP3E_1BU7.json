@@ -1,0 +1,225 @@
+{
+  "grade": "P3",
+  "source_file": "NTP3E_1BU7.pdf",
+  "document_unit_number": "7",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 28,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "The document covers a single module 'Exploring my city' with a focused set of skills, readings, vocabulary, and grammar within a limited page range (66-69).",
+        "Includes 'Warming up' quiz and 'Before you read' section specific to this module.",
+        "Contains a single reading text (itinerary) followed by comprehension questions."
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "7",
+      "filename_grade_hint": "1B",
+      "filename_unit_hint": "7",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "\"Module: Wonderful things and people\" appears on page 66",
+        "\"Exploring my city\" appears on page 66",
+        "The content covers Units A, B, C but unit numbers are only A, B, C labels, not traditional unit numbers",
+        "No explicit grade label like P3, Primary 3, Book 3A etc. shown",
+        "No publisher name shown",
+        "No textbook series name shown",
+        "No source code like NTP3E shown",
+        "No semester or book number shown",
+        "source code from filename: NTP3E",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 1B"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P3",
+    "level_confidence": 0.2,
+    "level_evidence": [],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1B",
+      "content evidence inferred level: P3"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "7"
+  },
+  "extractions": [
+    {
+      "unit_title": "Exploring my city",
+      "grammar_points": [
+        "Order of adjectives",
+        "Imperatives",
+        "Prepositions of movement and transport"
+      ],
+      "vocabulary_themes": [
+        "Types of transport",
+        "Places in a city"
+      ],
+      "vocabulary_words": [
+        "aeroplane",
+        "cable car",
+        "double-decker bus",
+        "ferry",
+        "Light Rail",
+        "minibus",
+        "MTR",
+        "private car",
+        "taxi",
+        "tram",
+        "beach",
+        "country park",
+        "hotel",
+        "market",
+        "museum",
+        "outlying island",
+        "pier",
+        "public housing estate",
+        "village",
+        "waterfront park"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Identifying the main theme",
+        "Understanding and following directions",
+        "Using appropriate intonation",
+        "Describing places",
+        "Using the suffixes -ful, -less and -ness"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "grade": "S1",
+  "source_file": "NTP3E_2AU3.pdf",
+  "document_unit_number": "3",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 28,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Healthy living",
+        "Skill: Identifying what a reference word refers to",
+        "Reading: 1 Infographic, 2 Presentation, 3 Blog entry",
+        "Pages 66-69 shown with a single module unit structure"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "3",
+      "filename_grade_hint": "2A",
+      "filename_unit_hint": "3",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Unit number '3' shown at top left of page",
+        "Content includes 'Module: Healthy living'",
+        "Text references Hong Kong teenage health issues",
+        "Sophisticated grammar like present perfect tense, conditional sentences type 0",
+        "Text level and topics suggest secondary school level",
+        "source code from filename: NTP3E",
+        "filename token ignored as ambiguous: 2A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "S1",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Conditional sentences about facts (type 0)",
+        "suggested_level": "S1",
+        "confidence": 0.9100000000000001
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 2A",
+      "content evidence inferred level: S1"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "3"
+  },
+  "extractions": [
+    {
+      "unit_title": "Get fit, stay healthy",
+      "grammar_points": [
+        "Present perfect tense",
+        "Conditional sentences about facts (type 0)",
+        "Adverbs of degree"
+      ],
+      "vocabulary_themes": [
+        "Health advice",
+        "Talking about food and nutrition"
+      ],
+      "vocabulary_words": [
+        "avoid processed foods",
+        "do not skip meals",
+        "exercise regularly",
+        "maintain personal hygiene",
+        "avoid staying up late",
+        "eat a balanced diet",
+        "limit your sugar intake",
+        "wear sunscreen",
+        "calories",
+        "dairy",
+        "fibre",
+        "protein",
+        "sugar",
+        "carbohydrates",
+        "fat",
+        "mineral",
+        "salt",
+        "vitamin"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

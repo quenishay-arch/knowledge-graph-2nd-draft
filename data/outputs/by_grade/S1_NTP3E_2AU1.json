@@ -1,0 +1,279 @@
+{
+  "grade": "S1",
+  "source_file": "NTP3E_2AU1.pdf",
+  "document_unit_number": "1",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 28,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Teenage life",
+        "Reading skill: Identifying opinions and preferences",
+        "Activity 2 Your teacher has asked you some questions about the texts on pages 4, 6 and 8",
+        "You have found a discussion forum about people's shopping preferences. Read the discussion forum posts.",
+        "Comprehension 1 Read the discussion forum posts and answer the questions."
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "1",
+      "filename_grade_hint": "2A",
+      "filename_unit_hint": "1",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Module: Teenage life (page header)",
+        "Let's go shopping! (module title)",
+        "Skills: Identifying opinions and preferences, Listening for similarities and differences, Using word stress, Using persuasive language, Using collocations about shopping",
+        "Vocabulary: Types of shops, Words about shopping",
+        "Grammar: Comparative and superlative adjectives, Conditional sentences about possible situations (type 1), Making comparisons",
+        "No explicit grade label found",
+        "No publisher listed",
+        "No textbook series name",
+        "No source code",
+        "No semester or book indication",
+        "No unit number",
+        "No units/modules explicitly listed (module title shown but no unit list)",
+        "School level not explicitly stated (content appears to be English/ESL materials)",
+        "No filename provided for hints",
+        "Cover page not available - only content pages",
+        "No explicit grade/level mention",
+        "No publishers or series codes visible",
+        "No semester/book number",
+        "No unit number on pages shown",
+        "No explicit unit list",
+        "Filename not provided to extract hints",
+        "School level not stated - could be secondary based on complexity but not explicit",
+        "units_explicitly_listed: false as no unit/module list is shown, only a module title 'Teenage life'",
+        "source code from filename: NTP3E",
+        "front matter term: teenage",
+        "front matter term: discussion forum",
+        "front matter term: shop reviews",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 2A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "S1",
+    "level_confidence": 0.624074074074074,
+    "level_evidence": [
+      {
+        "evidence": "Comparative and superlative adjectives",
+        "suggested_level": "P4",
+        "confidence": 0.81
+      },
+      {
+        "evidence": "Comparative and superlative adjectives",
+        "suggested_level": "S1",
+        "confidence": 0.81
+      },
+      {
+        "evidence": "Conditional sentences about possible situations (type 1)",
+        "suggested_level": "S1",
+        "confidence": 0.9100000000000001
+      },
+      {
+        "evidence": "Using persuasive language",
+        "suggested_level": "P5",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [
+      "Inferred level does not align with cross-unit grammar signals."
+    ],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 2A",
+      "content evidence inferred level: S1",
+      "Inferred level does not align with cross-unit grammar signals."
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "1"
+  },
+  "extractions": [
+    {
+      "unit_title": "Let's go shopping!",
+      "grammar_points": [
+        "Comparative and superlative adjectives",
+        "Conditional sentences about possible situations (type 1)",
+        "Making comparisons",
+        "Using as + adjective + as",
+        "Using the same as and different from",
+        "Using like and alike",
+        "Comparing quantities: more...than, fewer...than, less...than, the most, the fewest, the least"
+      ],
+      "vocabulary_themes": [
+        "Types of shops",
+        "Words about shopping"
+      ],
+      "vocabulary_words": [
+        "bakery",
+        "convenience store",
+        "drugstore",
+        "florist's",
+        "sports shop",
+        "boutique",
+        "department store",
+        "electronics shop",
+        "jewellery shop",
+        "supermarket",
+        "checkout",
+        "credit card",
+        "delivery",
+        "discount",
+        "exchange",
+        "promotion",
+        "receipt",
+        "return",
+        "self-service",
+        "shopping cart",
+        "bargain",
+        "purchase",
+        "browse",
+        "shop around",
+        "pop into",
+        "try on"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Identifying opinions and preferences",
+        "Listening for similarities and differences",
+        "Using word stress",
+        "Using persuasive language",
+        "Using collocations about shopping"
+      ],
+      "start_page": 1,
+      "end_page": 28,
+      "unit_number": ""
+    }
+  ]
+}

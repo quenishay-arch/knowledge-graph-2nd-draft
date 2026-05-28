@@ -1,0 +1,2775 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-28T08:05:32.439545+00:00",
+    "grades_processed": [
+      "P1",
+      "P3",
+      "P4",
+      "S1"
+    ],
+    "document_count": 6,
+    "edge_count": 167,
+    "documents": [
+      {
+        "grade": "P3",
+        "source_file": "NTP3E_1AU1.pdf",
+        "extraction_count": 1,
+        "document_type": "single_unit",
+        "level_confidence": 0.2
+      },
+      {
+        "grade": "P3",
+        "source_file": "NTP3E_1AU2.pdf",
+        "extraction_count": 1,
+        "document_type": "single_unit",
+        "level_confidence": 0.2
+      },
+      {
+        "grade": "S1",
+        "source_file": "NTP3E_2AU3.pdf",
+        "extraction_count": 1,
+        "document_type": "single_unit",
+        "level_confidence": 1.0
+      },
+      {
+        "grade": "P1",
+        "source_file": "NTP3E_2AU4.pdf",
+        "extraction_count": 1,
+        "document_type": "single_unit",
+        "level_confidence": 1.0
+      },
+      {
+        "grade": "P4",
+        "source_file": "NTP3E_3BU5.pdf",
+        "extraction_count": 2,
+        "document_type": "single_unit",
+        "level_confidence": 0.6693548387096775
+      },
+      {
+        "grade": "S1",
+        "source_file": "NTP3E_3BU6.pdf",
+        "extraction_count": 1,
+        "document_type": "single_unit",
+        "level_confidence": 0.5236842105263158
+      }
+    ]
+  },
+  "tables": {
+    "Units": [
+      {
+        "unit_id": "Ubbdec291f2d491ef",
+        "grade": "P3",
+        "source_file": "NTP3E_1AU1.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "NTP3E_1AU1",
+        "unit_title": "Nice to meet you!"
+      },
+      {
+        "unit_id": "Ubf3735439dc9c549",
+        "grade": "P3",
+        "source_file": "NTP3E_1AU2.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "NTP3E_1AU2",
+        "unit_title": "No place like school"
+      },
+      {
+        "unit_id": "Uf5bea7032029aafe",
+        "grade": "S1",
+        "source_file": "NTP3E_2AU3.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "NTP3E_2AU3",
+        "unit_title": "Get fit, stay healthy"
+      },
+      {
+        "unit_id": "U90446ad44e61aec3",
+        "grade": "P1",
+        "source_file": "NTP3E_2AU4.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "NTP3E_2AU4",
+        "unit_title": "Document"
+      },
+      {
+        "unit_id": "U6017ab5816b3ec4c",
+        "grade": "P4",
+        "source_file": "NTP3E_3BU5.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "NTP3E_3BU5",
+        "unit_title": "What does the future hold?"
+      },
+      {
+        "unit_id": "Ube4c849221009db3",
+        "grade": "P4",
+        "source_file": "NTP3E_3BU5.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "NTP3E_3BU5",
+        "unit_title": "Chapter 1"
+      },
+      {
+        "unit_id": "U41d2224875c2fce5",
+        "grade": "S1",
+        "source_file": "NTP3E_3BU6.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "NTP3E_3BU6",
+        "unit_title": "A climate emergency"
+      }
+    ],
+    "GrammarPoints": [
+      {
+        "grammar_id": "G1ac651af78203b7c",
+        "unit_id": "Ubbdec291f2d491ef",
+        "grammar_point": "Simple present tense"
+      },
+      {
+        "grammar_id": "Gb0f80b41ffa0dc8c",
+        "unit_id": "Ubbdec291f2d491ef",
+        "grammar_point": "Definite and indefinite articles"
+      },
+      {
+        "grammar_id": "G5cd9ccf808c5ce5c",
+        "unit_id": "Ubbdec291f2d491ef",
+        "grammar_point": "Adverbs of frequency"
+      },
+      {
+        "grammar_id": "G0185b9c7d982d9d7",
+        "unit_id": "Ubbdec291f2d491ef",
+        "grammar_point": "Personal pronouns"
+      },
+      {
+        "grammar_id": "G8c34dad73fa45110",
+        "unit_id": "Ubf3735439dc9c549",
+        "grammar_point": "Present continuous tense"
+      },
+      {
+        "grammar_id": "G4630355f590f2027",
+        "unit_id": "Ubf3735439dc9c549",
+        "grammar_point": "There is and There are"
+      },
+      {
+        "grammar_id": "G33ebd8e1eff181f2",
+        "unit_id": "Ubf3735439dc9c549",
+        "grammar_point": "Wh-questions"
+      },
+      {
+        "grammar_id": "Ga002a1cf9ef00c4c",
+        "unit_id": "Ubf3735439dc9c549",
+        "grammar_point": "Prepositions of place"
+      },
+      {
+        "grammar_id": "G15d79e1c893c6366",
+        "unit_id": "Uf5bea7032029aafe",
+        "grammar_point": "Present perfect tense"
+      },
+      {
+        "grammar_id": "G11a3a9751e9b86ae",
+        "unit_id": "Uf5bea7032029aafe",
+        "grammar_point": "Conditional sentences about facts (type 0)"
+      },
+      {
+        "grammar_id": "G3ce67e753c0bfad0",
+        "unit_id": "Uf5bea7032029aafe",
+        "grammar_point": "Adverbs of degree"
+      },
+      {
+        "grammar_id": "G85cb5f6a103a69e5",
+        "unit_id": "U90446ad44e61aec3",
+        "grammar_point": "Adverbs of sequence"
+      },
+      {
+        "grammar_id": "G73a0cfbbb712887f",
+        "unit_id": "U90446ad44e61aec3",
+        "grammar_point": "Using the simple present tense to talk about timetables and schedules"
+      },
+      {
+        "grammar_id": "G3d941bac356fe090",
+        "unit_id": "U90446ad44e61aec3",
+        "grammar_point": "Using the present continuous tense to talk about arrangements and plans"
+      },
+      {
+        "grammar_id": "G712066642461be00",
+        "unit_id": "U6017ab5816b3ec4c",
+        "grammar_point": "Passive voice"
+      },
+      {
+        "grammar_id": "G3fc4a973fc972819",
+        "unit_id": "U6017ab5816b3ec4c",
+        "grammar_point": "Future continuous tense"
+      },
+      {
+        "grammar_id": "G30091e1f83fd3b15",
+        "unit_id": "U6017ab5816b3ec4c",
+        "grammar_point": "Comparative and superlative adverbs"
+      },
+      {
+        "grammar_id": "Ga0960ddcb1d1b4cc",
+        "unit_id": "Ube4c849221009db3",
+        "grammar_point": "Passive voice"
+      },
+      {
+        "grammar_id": "Gc4df427957fa29fc",
+        "unit_id": "Ube4c849221009db3",
+        "grammar_point": "Comparative and superlative adverbs"
+      },
+      {
+        "grammar_id": "Gba42bd7ec105751f",
+        "unit_id": "Ube4c849221009db3",
+        "grammar_point": "Future continuous tense"
+      },
+      {
+        "grammar_id": "Gdac0bc8d355571ee",
+        "unit_id": "U41d2224875c2fce5",
+        "grammar_point": "Conditional sentences about unfulfilled past situations (type 3)"
+      },
+      {
+        "grammar_id": "Gc42d2c960ae1c56b",
+        "unit_id": "U41d2224875c2fce5",
+        "grammar_point": "Using if only/wish"
+      },
+      {
+        "grammar_id": "G309e413300631723",
+        "unit_id": "U41d2224875c2fce5",
+        "grammar_point": "Gerunds and to-infinitives"
+      }
+    ],
+    "VocabularyThemes": [
+      {
+        "vocab_theme_id": "VT82bf40810ffe341c",
+        "unit_id": "Ubbdec291f2d491ef",
+        "theme": "Describing appearance"
+      },
+      {
+        "vocab_theme_id": "VTc0da4cb110bebdb6",
+        "unit_id": "Ubbdec291f2d491ef",
+        "theme": "Describing personality"
+      },
+      {
+        "vocab_theme_id": "VTeac3a734e830c68b",
+        "unit_id": "Ubf3735439dc9c549",
+        "theme": "School places and facilities"
+      },
+      {
+        "vocab_theme_id": "VT3c1ab8384d48da6a",
+        "unit_id": "Ubf3735439dc9c549",
+        "theme": "Subjects and school clubs"
+      },
+      {
+        "vocab_theme_id": "VTd5fb35bf4aee7d70",
+        "unit_id": "Uf5bea7032029aafe",
+        "theme": "Health advice"
+      },
+      {
+        "vocab_theme_id": "VTff954ff19fff5de7",
+        "unit_id": "Uf5bea7032029aafe",
+        "theme": "Talking about food and nutrition"
+      },
+      {
+        "vocab_theme_id": "VT7928abedc9e4c176",
+        "unit_id": "U90446ad44e61aec3",
+        "theme": "Words about travelling"
+      },
+      {
+        "vocab_theme_id": "VTd187012b9e4eeeea",
+        "unit_id": "U90446ad44e61aec3",
+        "theme": "At the airport"
+      },
+      {
+        "vocab_theme_id": "VTd8c550d56a8bf98d",
+        "unit_id": "U90446ad44e61aec3",
+        "theme": "Phrasal verbs (related to transport and travelling)"
+      },
+      {
+        "vocab_theme_id": "VT5e85fa546aa3b35c",
+        "unit_id": "U6017ab5816b3ec4c",
+        "theme": "Future technologies"
+      },
+      {
+        "vocab_theme_id": "VT3dc51aaacd4a6c99",
+        "unit_id": "U6017ab5816b3ec4c",
+        "theme": "Talking about technology"
+      },
+      {
+        "vocab_theme_id": "VT418749a9359adabd",
+        "unit_id": "Ube4c849221009db3",
+        "theme": "Future technologies"
+      },
+      {
+        "vocab_theme_id": "VTe1bc8f58cb04cb45",
+        "unit_id": "Ube4c849221009db3",
+        "theme": "Talking about technology"
+      },
+      {
+        "vocab_theme_id": "VTb407f88f2c310190",
+        "unit_id": "Ube4c849221009db3",
+        "theme": "Understanding homonyms"
+      },
+      {
+        "vocab_theme_id": "VTbeadff8131f6cef1",
+        "unit_id": "U41d2224875c2fce5",
+        "theme": "Environmental problems"
+      },
+      {
+        "vocab_theme_id": "VT8e67d66d8d1d5ce0",
+        "unit_id": "U41d2224875c2fce5",
+        "theme": "Sustainable living"
+      }
+    ],
+    "VocabularyWords": [
+      {
+        "vocab_word_id": "VW1d0d7c3d60c29dea",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "wavy hair"
+      },
+      {
+        "vocab_word_id": "VW9e2adf646454ea5a",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "chubby cheeks"
+      },
+      {
+        "vocab_word_id": "VWb75be99ef9009303",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "fringe"
+      },
+      {
+        "vocab_word_id": "VW3f58980ce1f75d37",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "curly hair"
+      },
+      {
+        "vocab_word_id": "VWe7dc3a8abcb6b6c9",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "straight hair"
+      },
+      {
+        "vocab_word_id": "VW3e49f7a4a11e7169",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "round face"
+      },
+      {
+        "vocab_word_id": "VW3b83c090064fc745",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "slim"
+      },
+      {
+        "vocab_word_id": "VW50064ba56671a7a9",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "fair"
+      },
+      {
+        "vocab_word_id": "VW3c7dcb4ff2b5c4e0",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "bossy"
+      },
+      {
+        "vocab_word_id": "VWdc3488052b582c0e",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "cheerful"
+      },
+      {
+        "vocab_word_id": "VWe884062881f51068",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "curious"
+      },
+      {
+        "vocab_word_id": "VWa86fa634d9a3271f",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "easy-going"
+      },
+      {
+        "vocab_word_id": "VW4c6443bdbbf41e2c",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "energetic"
+      },
+      {
+        "vocab_word_id": "VW80c5b00b246273ef",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "kind"
+      },
+      {
+        "vocab_word_id": "VW5be6089fc2d2240c",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "shy"
+      },
+      {
+        "vocab_word_id": "VW2bda031d5ce4d5a3",
+        "unit_id": "Ubbdec291f2d491ef",
+        "word": "talkative"
+      },
+      {
+        "vocab_word_id": "VW5b1c34ee299ef047",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "avoid processed foods"
+      },
+      {
+        "vocab_word_id": "VW18bc8f65d6e1a3c9",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "do not skip meals"
+      },
+      {
+        "vocab_word_id": "VW8ad65989ff2a45da",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "exercise regularly"
+      },
+      {
+        "vocab_word_id": "VWeb6a9eecc68ef9a6",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "maintain personal hygiene"
+      },
+      {
+        "vocab_word_id": "VW7285d76558209e2e",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "avoid staying up late"
+      },
+      {
+        "vocab_word_id": "VWc0a3d892a3867699",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "eat a balanced diet"
+      },
+      {
+        "vocab_word_id": "VW82a9aaa049e16be5",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "limit your sugar intake"
+      },
+      {
+        "vocab_word_id": "VW3e572c14af3eece0",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "wear sunscreen"
+      },
+      {
+        "vocab_word_id": "VWa7e88511d1845aff",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "calories"
+      },
+      {
+        "vocab_word_id": "VW28054d95bd25d5f0",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "dairy"
+      },
+      {
+        "vocab_word_id": "VWdb244b4a07e261c8",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "fibre"
+      },
+      {
+        "vocab_word_id": "VWe6a4f2ba9997411e",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "protein"
+      },
+      {
+        "vocab_word_id": "VWad2d937c6772ffdf",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "sugar"
+      },
+      {
+        "vocab_word_id": "VW4df2691354fd7e45",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "carbohydrates"
+      },
+      {
+        "vocab_word_id": "VWf5dd8667de1ce441",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "fat"
+      },
+      {
+        "vocab_word_id": "VWcee21279f48b1479",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "mineral"
+      },
+      {
+        "vocab_word_id": "VWbe045a541002d5d7",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "salt"
+      },
+      {
+        "vocab_word_id": "VW43b28bf008ded2a1",
+        "unit_id": "Uf5bea7032029aafe",
+        "word": "vitamin"
+      },
+      {
+        "vocab_word_id": "VW5c04c0ee75a41a49",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "accommodation"
+      },
+      {
+        "vocab_word_id": "VWfc7d07c477d7e555",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "check in"
+      },
+      {
+        "vocab_word_id": "VW1fc9a83af66ef403",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "jet lag"
+      },
+      {
+        "vocab_word_id": "VW8b500b968470d6e2",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "sightseeing"
+      },
+      {
+        "vocab_word_id": "VWbfbdf363a9eaaad7",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "time zone"
+      },
+      {
+        "vocab_word_id": "VWbdbd9a2e7c3b18e0",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "attractions"
+      },
+      {
+        "vocab_word_id": "VWdbf96c8a5a35d9e7",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "guided tour"
+      },
+      {
+        "vocab_word_id": "VWa0b6d7f2d098102f",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "motion sickness"
+      },
+      {
+        "vocab_word_id": "VWff3f9de31686f318",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "take off"
+      },
+      {
+        "vocab_word_id": "VW01fb6d75d20ebada",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "travel agency"
+      },
+      {
+        "vocab_word_id": "VW7051566cda3a8571",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "baggage reclaim"
+      },
+      {
+        "vocab_word_id": "VW5a024fc5d2e50c69",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "boarding pass"
+      },
+      {
+        "vocab_word_id": "VW66a9c3418019ffe4",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "check-in desk"
+      },
+      {
+        "vocab_word_id": "VWc0534a0beb6b864f",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "direct flight"
+      },
+      {
+        "vocab_word_id": "VWaf85167b706db52b",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "duty-free shops"
+      },
+      {
+        "vocab_word_id": "VW542ae60cb409fa51",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "hand luggage"
+      },
+      {
+        "vocab_word_id": "VW52e2dfc1c91024fd",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "passport"
+      },
+      {
+        "vocab_word_id": "VWb8bdc8083ba101c9",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "stopover"
+      },
+      {
+        "vocab_word_id": "VW5c261a263c8b6542",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "look forward to"
+      },
+      {
+        "vocab_word_id": "VW1c49ad0ea61c5097",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "set off"
+      },
+      {
+        "vocab_word_id": "VWbcb96cd4d2590a43",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "sleep over"
+      },
+      {
+        "vocab_word_id": "VW5dc9a02efed4d377",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "take off"
+      },
+      {
+        "vocab_word_id": "VW66e2d1bf5df52ddb",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "drop off"
+      },
+      {
+        "vocab_word_id": "VW3eb3b7333a2441c8",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "get away"
+      },
+      {
+        "vocab_word_id": "VW3868af4e71fc201d",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "get back"
+      },
+      {
+        "vocab_word_id": "VWbdae45bbd82d0370",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "get off"
+      },
+      {
+        "vocab_word_id": "VWbcb01a8ccd02ac39",
+        "unit_id": "U90446ad44e61aec3",
+        "word": "get on"
+      },
+      {
+        "vocab_word_id": "VWf3a9a9f595a46c75",
+        "unit_id": "Ube4c849221009db3",
+        "word": "3D printer"
+      },
+      {
+        "vocab_word_id": "VW6106c4333d14a24b",
+        "unit_id": "Ube4c849221009db3",
+        "word": "flying taxi"
+      },
+      {
+        "vocab_word_id": "VWbde81362ab7da863",
+        "unit_id": "Ube4c849221009db3",
+        "word": "smart home"
+      },
+      {
+        "vocab_word_id": "VW2c4db1583178a0be",
+        "unit_id": "Ube4c849221009db3",
+        "word": "virtual reality"
+      },
+      {
+        "vocab_word_id": "VWe30d43ccb6954a15",
+        "unit_id": "Ube4c849221009db3",
+        "word": "artificial intelligence"
+      },
+      {
+        "vocab_word_id": "VW155ee0ce4cd29a7f",
+        "unit_id": "Ube4c849221009db3",
+        "word": "personal robot"
+      },
+      {
+        "vocab_word_id": "VW3e97676bd9eea8b3",
+        "unit_id": "Ube4c849221009db3",
+        "word": "space travel"
+      },
+      {
+        "vocab_word_id": "VWb4947344cc40a09d",
+        "unit_id": "Ube4c849221009db3",
+        "word": "adapt"
+      },
+      {
+        "vocab_word_id": "VWd889ef438b1ed211",
+        "unit_id": "Ube4c849221009db3",
+        "word": "advance"
+      },
+      {
+        "vocab_word_id": "VW51f6339e77d66a35",
+        "unit_id": "Ube4c849221009db3",
+        "word": "impact"
+      },
+      {
+        "vocab_word_id": "VW85274b53a89e4995",
+        "unit_id": "Ube4c849221009db3",
+        "word": "productivity"
+      },
+      {
+        "vocab_word_id": "VWf8fb0849d7c6a9dc",
+        "unit_id": "Ube4c849221009db3",
+        "word": "quality of life"
+      },
+      {
+        "vocab_word_id": "VWe60a98daf43895c3",
+        "unit_id": "Ube4c849221009db3",
+        "word": "sophisticated"
+      },
+      {
+        "vocab_word_id": "VW96259b1054d496d7",
+        "unit_id": "Ube4c849221009db3",
+        "word": "transform"
+      },
+      {
+        "vocab_word_id": "VWdfb4fa12c74a87e2",
+        "unit_id": "Ube4c849221009db3",
+        "word": "debate"
+      },
+      {
+        "vocab_word_id": "VWb05085581654f1c7",
+        "unit_id": "Ube4c849221009db3",
+        "word": "diagnose"
+      },
+      {
+        "vocab_word_id": "VWf848ffb174a23b0e",
+        "unit_id": "Ube4c849221009db3",
+        "word": "out of hand"
+      },
+      {
+        "vocab_word_id": "VWa71d4131ea27eaa4",
+        "unit_id": "Ube4c849221009db3",
+        "word": "reorganize"
+      },
+      {
+        "vocab_word_id": "VW84c907e9431036b7",
+        "unit_id": "Ube4c849221009db3",
+        "word": "glimpse"
+      },
+      {
+        "vocab_word_id": "VW5d637d4d2d37a9af",
+        "unit_id": "Ube4c849221009db3",
+        "word": "leisure"
+      },
+      {
+        "vocab_word_id": "VWae0512169a6b7b41",
+        "unit_id": "Ube4c849221009db3",
+        "word": "reality"
+      },
+      {
+        "vocab_word_id": "VW17ec3f58d38ab4da",
+        "unit_id": "Ube4c849221009db3",
+        "word": "sustainability"
+      }
+    ],
+    "Skills": [
+      {
+        "skill_id": "Sc0c819e05adcf027",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S06df709234a22878",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "Sd889ba2ef14c13a2",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S74f22c843feb5223",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "Sace32eccc672e0b7",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Skimming and scanning"
+      },
+      {
+        "skill_id": "S4dda0a1d76a3c86b",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Listening for descriptions of people"
+      },
+      {
+        "skill_id": "Sf7616fbd483cae2d",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Making eye contact"
+      },
+      {
+        "skill_id": "S3f103060a813dd5e",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Describing people"
+      },
+      {
+        "skill_id": "Sc7b825ebdddfbf94",
+        "unit_id": "Ubbdec291f2d491ef",
+        "language_skill": "Understanding parts of speech"
+      },
+      {
+        "skill_id": "S8c5b012ea568bb83",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S77ae5e9d581a1fe7",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "Sca1548ae34b76dc5",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S8e42868ca4b79455",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "Sa72f73d32f564c54",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Locating specific information"
+      },
+      {
+        "skill_id": "Se1bae8bf1a6836a5",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Listening and labelling a floor plan"
+      },
+      {
+        "skill_id": "S17c16153d43aed3d",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Intonation of Wh-questions and Yes/No questions"
+      },
+      {
+        "skill_id": "S4685190e1bcf22d1",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Engaging the audience"
+      },
+      {
+        "skill_id": "S78a522de06daec40",
+        "unit_id": "Ubf3735439dc9c549",
+        "language_skill": "Using a dictionary"
+      },
+      {
+        "skill_id": "Sadbc4618b97bbb89",
+        "unit_id": "Uf5bea7032029aafe",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S9260b3543ad7a13e",
+        "unit_id": "Uf5bea7032029aafe",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "Sc2c3c7e7810229db",
+        "unit_id": "Uf5bea7032029aafe",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "Sd163d1475fa2d570",
+        "unit_id": "Uf5bea7032029aafe",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "S96cc987865c407d6",
+        "unit_id": "U90446ad44e61aec3",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S7b5d90d0dd2046a2",
+        "unit_id": "U90446ad44e61aec3",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S348f2e72c971e6bf",
+        "unit_id": "U90446ad44e61aec3",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "S3a529ad1536f903e",
+        "unit_id": "U90446ad44e61aec3",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "S8385eb60727d524f",
+        "unit_id": "U90446ad44e61aec3",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "S106f1a1070cf79f8",
+        "unit_id": "U6017ab5816b3ec4c",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S2ff1ab04faaa8a17",
+        "unit_id": "U6017ab5816b3ec4c",
+        "language_skill": "Vocabulary"
+      },
+      {
+        "skill_id": "S1af104e48dae96df",
+        "unit_id": "U6017ab5816b3ec4c",
+        "language_skill": "Grammar"
+      },
+      {
+        "skill_id": "S76b74df88c9d477c",
+        "unit_id": "U6017ab5816b3ec4c",
+        "language_skill": "Listening for possibility"
+      },
+      {
+        "skill_id": "S1844ed056d23e6c1",
+        "unit_id": "U6017ab5816b3ec4c",
+        "language_skill": "Concluding a presentation"
+      },
+      {
+        "skill_id": "S359307d7ef1cfd87",
+        "unit_id": "U6017ab5816b3ec4c",
+        "language_skill": "Supporting arguments"
+      },
+      {
+        "skill_id": "S77b28d952f55db14",
+        "unit_id": "U6017ab5816b3ec4c",
+        "language_skill": "Understanding homonyms"
+      },
+      {
+        "skill_id": "Sd760f71567bea89b",
+        "unit_id": "U6017ab5816b3ec4c",
+        "language_skill": "Following the development of a point of view or argument"
+      },
+      {
+        "skill_id": "S266af0d4787ff7fe",
+        "unit_id": "Ube4c849221009db3",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "Safafaa36b7f5e23c",
+        "unit_id": "Ube4c849221009db3",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "Sfed4b3e6a0a0133c",
+        "unit_id": "Ube4c849221009db3",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "Sabcdb5222dd2c170",
+        "unit_id": "Ube4c849221009db3",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "Sdc71c960b1fd561c",
+        "unit_id": "Ube4c849221009db3",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "S47d9ae5d35631a39",
+        "unit_id": "U41d2224875c2fce5",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S2d97976a626632b4",
+        "unit_id": "U41d2224875c2fce5",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "Sab77a15e57bff9ba",
+        "unit_id": "U41d2224875c2fce5",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "Sdf1752777e280560",
+        "unit_id": "U41d2224875c2fce5",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "S0a25648ba8d64163",
+        "unit_id": "U41d2224875c2fce5",
+        "language_skill": "Phonics"
+      }
+    ],
+    "Edges": [
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "G1ac651af78203b7c",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "Gb0f80b41ffa0dc8c",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "G5cd9ccf808c5ce5c",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "G0185b9c7d982d9d7",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VT82bf40810ffe341c",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VTc0da4cb110bebdb6",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW1d0d7c3d60c29dea",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW9e2adf646454ea5a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VWb75be99ef9009303",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW3f58980ce1f75d37",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VWe7dc3a8abcb6b6c9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW3e49f7a4a11e7169",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW3b83c090064fc745",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW50064ba56671a7a9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW3c7dcb4ff2b5c4e0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VWdc3488052b582c0e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VWe884062881f51068",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VWa86fa634d9a3271f",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW4c6443bdbbf41e2c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW80c5b00b246273ef",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW5be6089fc2d2240c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "VW2bda031d5ce4d5a3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "Sc0c819e05adcf027",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "S06df709234a22878",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "Sd889ba2ef14c13a2",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "S74f22c843feb5223",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "Sace32eccc672e0b7",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "S4dda0a1d76a3c86b",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "Sf7616fbd483cae2d",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "S3f103060a813dd5e",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubbdec291f2d491ef",
+        "target_id": "Sc7b825ebdddfbf94",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "G8c34dad73fa45110",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "G4630355f590f2027",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "G33ebd8e1eff181f2",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "Ga002a1cf9ef00c4c",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "VTeac3a734e830c68b",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "VT3c1ab8384d48da6a",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "S8c5b012ea568bb83",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "S77ae5e9d581a1fe7",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "Sca1548ae34b76dc5",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "S8e42868ca4b79455",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "Sa72f73d32f564c54",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "Se1bae8bf1a6836a5",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "S17c16153d43aed3d",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "S4685190e1bcf22d1",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ubf3735439dc9c549",
+        "target_id": "S78a522de06daec40",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "G15d79e1c893c6366",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "G11a3a9751e9b86ae",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "G3ce67e753c0bfad0",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VTd5fb35bf4aee7d70",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VTff954ff19fff5de7",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW5b1c34ee299ef047",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW18bc8f65d6e1a3c9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW8ad65989ff2a45da",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWeb6a9eecc68ef9a6",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW7285d76558209e2e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWc0a3d892a3867699",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW82a9aaa049e16be5",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW3e572c14af3eece0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWa7e88511d1845aff",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW28054d95bd25d5f0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWdb244b4a07e261c8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWe6a4f2ba9997411e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWad2d937c6772ffdf",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW4df2691354fd7e45",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWf5dd8667de1ce441",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWcee21279f48b1479",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VWbe045a541002d5d7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "VW43b28bf008ded2a1",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "Sadbc4618b97bbb89",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "S9260b3543ad7a13e",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "Sc2c3c7e7810229db",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uf5bea7032029aafe",
+        "target_id": "Sd163d1475fa2d570",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "G85cb5f6a103a69e5",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "G73a0cfbbb712887f",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "G3d941bac356fe090",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VT7928abedc9e4c176",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VTd187012b9e4eeeea",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VTd8c550d56a8bf98d",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW5c04c0ee75a41a49",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWfc7d07c477d7e555",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW1fc9a83af66ef403",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW8b500b968470d6e2",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWbfbdf363a9eaaad7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWbdbd9a2e7c3b18e0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWdbf96c8a5a35d9e7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWa0b6d7f2d098102f",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWff3f9de31686f318",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW01fb6d75d20ebada",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW7051566cda3a8571",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW5a024fc5d2e50c69",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW66a9c3418019ffe4",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWc0534a0beb6b864f",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWaf85167b706db52b",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW542ae60cb409fa51",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW52e2dfc1c91024fd",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWb8bdc8083ba101c9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW5c261a263c8b6542",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW1c49ad0ea61c5097",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWbcb96cd4d2590a43",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW5dc9a02efed4d377",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW66e2d1bf5df52ddb",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW3eb3b7333a2441c8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VW3868af4e71fc201d",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWbdae45bbd82d0370",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "VWbcb01a8ccd02ac39",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "S96cc987865c407d6",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "S7b5d90d0dd2046a2",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "S348f2e72c971e6bf",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "S3a529ad1536f903e",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U90446ad44e61aec3",
+        "target_id": "S8385eb60727d524f",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "G712066642461be00",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "G3fc4a973fc972819",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "G30091e1f83fd3b15",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "VT5e85fa546aa3b35c",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "VT3dc51aaacd4a6c99",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "S106f1a1070cf79f8",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "S2ff1ab04faaa8a17",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "S1af104e48dae96df",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "S76b74df88c9d477c",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "S1844ed056d23e6c1",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "S359307d7ef1cfd87",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "S77b28d952f55db14",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6017ab5816b3ec4c",
+        "target_id": "Sd760f71567bea89b",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "Ga0960ddcb1d1b4cc",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "Gc4df427957fa29fc",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "Gba42bd7ec105751f",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VT418749a9359adabd",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VTe1bc8f58cb04cb45",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VTb407f88f2c310190",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWf3a9a9f595a46c75",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW6106c4333d14a24b",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWbde81362ab7da863",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW2c4db1583178a0be",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWe30d43ccb6954a15",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW155ee0ce4cd29a7f",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW3e97676bd9eea8b3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWb4947344cc40a09d",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWd889ef438b1ed211",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW51f6339e77d66a35",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW85274b53a89e4995",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWf8fb0849d7c6a9dc",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWe60a98daf43895c3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW96259b1054d496d7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWdfb4fa12c74a87e2",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWb05085581654f1c7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWf848ffb174a23b0e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWa71d4131ea27eaa4",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW84c907e9431036b7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW5d637d4d2d37a9af",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VWae0512169a6b7b41",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "VW17ec3f58d38ab4da",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "S266af0d4787ff7fe",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "Safafaa36b7f5e23c",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "Sfed4b3e6a0a0133c",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "Sabcdb5222dd2c170",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ube4c849221009db3",
+        "target_id": "Sdc71c960b1fd561c",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "Gdac0bc8d355571ee",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "Gc42d2c960ae1c56b",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "G309e413300631723",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "VTbeadff8131f6cef1",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "VT8e67d66d8d1d5ce0",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "S47d9ae5d35631a39",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "S2d97976a626632b4",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "Sab77a15e57bff9ba",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "Sdf1752777e280560",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U41d2224875c2fce5",
+        "target_id": "S0a25648ba8d64163",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      }
+    ]
+  },
+  "extractions_by_document": [
+    {
+      "grade": "P3",
+      "source_file": "NTP3E_1AU1.pdf",
+      "document_analysis": {
+        "document_type": {
+          "document_type": "single_unit",
+          "evidence": [
+            "Module: Getting along with others",
+            "Skill focus on 'Skimming and scanning', 'Listening for descriptions of people', 'Making eye contact', 'Describing people', 'Understanding parts of speech'",
+            "Contains Warming up activity, Before you read, Reading texts, Comprehension activities all within one module/unit"
+          ]
+        },
+        "metadata": {
+          "explicit_grade_label": "",
+          "publisher": "",
+          "textbook_series": "",
+          "source_code": "NTP3E",
+          "semester_or_book": "",
+          "unit_number": "1",
+          "filename_grade_hint": "1A",
+          "filename_unit_hint": "1",
+          "school_level": "primary",
+          "units_explicitly_listed": true,
+          "evidence": [
+            "Cover page shows 'Module: Getting along with others' with Reading, Vocabulary, Grammar sections indicating a textbook unit structure",
+            "Unit number '1' visible at top of first page",
+            "Content includes 'Warming up' activity, 'Before you read' skill instruction, and graded reading passages typical of primary-level ESL textbooks",
+            "source code from filename: NTP3E",
+            "filename token ignored as ambiguous: 1A"
+          ]
+        },
+        "claimed_level": "Unknown",
+        "inferred_level": "P3",
+        "level_confidence": 0.2,
+        "level_evidence": [],
+        "consistency_issues": [],
+        "level_decision_trace": [
+          "filename token ignored as ambiguous: 1A",
+          "content evidence inferred level: P3"
+        ],
+        "total_units_detected": 1,
+        "document_unit_number": "1"
+      },
+      "units": [
+        {
+          "unit_title": "Nice to meet you!",
+          "grammar_points": [
+            "Simple present tense",
+            "Definite and indefinite articles",
+            "Adverbs of frequency",
+            "Personal pronouns"
+          ],
+          "vocabulary_themes": [
+            "Describing appearance",
+            "Describing personality"
+          ],
+          "vocabulary_words": [
+            "wavy hair",
+            "chubby cheeks",
+            "fringe",
+            "curly hair",
+            "straight hair",
+            "round face",
+            "slim",
+            "fair",
+            "bossy",
+            "cheerful",
+            "curious",
+            "easy-going",
+            "energetic",
+            "kind",
+            "shy",
+            "talkative"
+          ],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Listening",
+            "Skimming and scanning",
+            "Listening for descriptions of people",
+            "Making eye contact",
+            "Describing people",
+            "Understanding parts of speech"
+          ],
+          "start_page": 1,
+          "end_page": 28,
+          "unit_number": ""
+        }
+      ]
+    },
+    {
+      "grade": "P3",
+      "source_file": "NTP3E_1AU2.pdf",
+      "document_analysis": {
+        "document_type": {
+          "document_type": "single_unit",
+          "evidence": [
+            "Module: Study, school life and work",
+            "READING: 1 Poem, 2 Vlog transcript, 3 Article",
+            "Warming up Activity 1",
+            "Activity 2 Before you read",
+            "Reading: Text 1 Poem",
+            "Comprehension 1"
+          ]
+        },
+        "metadata": {
+          "explicit_grade_label": "",
+          "publisher": "",
+          "textbook_series": "",
+          "source_code": "NTP3E",
+          "semester_or_book": "2",
+          "unit_number": "3",
+          "filename_grade_hint": "1A",
+          "filename_unit_hint": "2",
+          "school_level": "primary",
+          "units_explicitly_listed": false,
+          "evidence": [
+            "Book number '2' shown at top-left of first page",
+            "Module title: 'Study, school life and work' with 'No place like school' as module/unit theme",
+            "Content focuses on school places, facilities, subjects, clubs - typical of primary ESL textbook",
+            "Reading level and layout (large text, many visuals, simple grammar points like present continuous, There is/There are) suggests primary level",
+            "source code from filename: NTP3E",
+            "filename token ignored as ambiguous: 1A"
+          ]
+        },
+        "claimed_level": "Unknown",
+        "inferred_level": "P3",
+        "level_confidence": 0.2,
+        "level_evidence": [],
+        "consistency_issues": [],
+        "level_decision_trace": [
+          "filename token ignored as ambiguous: 1A",
+          "content evidence inferred level: P3"
+        ],
+        "total_units_detected": 1,
+        "document_unit_number": "3"
+      },
+      "units": [
+        {
+          "unit_title": "No place like school",
+          "grammar_points": [
+            "Present continuous tense",
+            "There is and There are",
+            "Wh-questions",
+            "Prepositions of place"
+          ],
+          "vocabulary_themes": [
+            "School places and facilities",
+            "Subjects and school clubs"
+          ],
+          "vocabulary_words": [],
+          "language_skills": [
+            "Reading",
+            "Listening",
+            "Speaking",
+            "Writing",
+            "Locating specific information",
+            "Listening and labelling a floor plan",
+            "Intonation of Wh-questions and Yes/No questions",
+            "Engaging the audience",
+            "Using a dictionary"
+          ],
+          "start_page": 1,
+          "end_page": 32,
+          "unit_number": ""
+        }
+      ]
+    },
+    {
+      "grade": "S1",
+      "source_file": "NTP3E_2AU3.pdf",
+      "document_analysis": {
+        "document_type": {
+          "document_type": "single_unit",
+          "evidence": [
+            "Module: Healthy living",
+            "Skill: Identifying what a reference word refers to",
+            "Reading: 1 Infographic, 2 Presentation, 3 Blog entry",
+            "Pages 66-69 shown with a single module unit structure"
+          ]
+        },
+        "metadata": {
+          "explicit_grade_label": "",
+          "publisher": "",
+          "textbook_series": "",
+          "source_code": "NTP3E",
+          "semester_or_book": "",
+          "unit_number": "3",
+          "filename_grade_hint": "2A",
+          "filename_unit_hint": "3",
+          "school_level": "secondary",
+          "units_explicitly_listed": false,
+          "evidence": [
+            "Unit number '3' shown at top left of page",
+            "Content includes 'Module: Healthy living'",
+            "Text references Hong Kong teenage health issues",
+            "Sophisticated grammar like present perfect tense, conditional sentences type 0",
+            "Text level and topics suggest secondary school level",
+            "source code from filename: NTP3E",
+            "filename token ignored as ambiguous: 2A"
+          ]
+        },
+        "claimed_level": "Unknown",
+        "inferred_level": "S1",
+        "level_confidence": 1.0,
+        "level_evidence": [
+          {
+            "evidence": "Conditional sentences about facts (type 0)",
+            "suggested_level": "S1",
+            "confidence": 0.9100000000000001
+          }
+        ],
+        "consistency_issues": [],
+        "level_decision_trace": [
+          "filename token ignored as ambiguous: 2A",
+          "content evidence inferred level: S1"
+        ],
+        "total_units_detected": 1,
+        "document_unit_number": "3"
+      },
+      "units": [
+        {
+          "unit_title": "Get fit, stay healthy",
+          "grammar_points": [
+            "Present perfect tense",
+            "Conditional sentences about facts (type 0)",
+            "Adverbs of degree"
+          ],
+          "vocabulary_themes": [
+            "Health advice",
+            "Talking about food and nutrition"
+          ],
+          "vocabulary_words": [
+            "avoid processed foods",
+            "do not skip meals",
+            "exercise regularly",
+            "maintain personal hygiene",
+            "avoid staying up late",
+            "eat a balanced diet",
+            "limit your sugar intake",
+            "wear sunscreen",
+            "calories",
+            "dairy",
+            "fibre",
+            "protein",
+            "sugar",
+            "carbohydrates",
+            "fat",
+            "mineral",
+            "salt",
+            "vitamin"
+          ],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Listening"
+          ],
+          "start_page": 1,
+          "end_page": 28,
+          "unit_number": ""
+        }
+      ]
+    },
+    {
+      "grade": "P1",
+      "source_file": "NTP3E_2AU4.pdf",
+      "document_analysis": {
+        "document_type": {
+          "document_type": "single_unit",
+          "evidence": [
+            "Module: Cultures of the world",
+            "SKILLS: Understanding the main idea of a paragraph, Listening for options, Talking about personal experiences, Using informal language, Using phrasal verbs",
+            "Warming up activities",
+            "Reading section with Text 1 (Promotional web page), Text 2 (Personal email), Text 3 (Travel guide)",
+            "Comprehension questions for Text 1",
+            "Pages numbered 94-97 within a single module/unit"
+          ]
+        },
+        "metadata": {
+          "explicit_grade_label": "",
+          "publisher": "",
+          "textbook_series": "",
+          "source_code": "NTP3E",
+          "semester_or_book": "",
+          "unit_number": "10",
+          "filename_grade_hint": "2A",
+          "filename_unit_hint": "4",
+          "school_level": "secondary",
+          "units_explicitly_listed": false,
+          "evidence": [
+            "Source image shows textbook pages 94-97 for what appears to be Secondary 4 English",
+            "Module title: 'Cultures of the world'",
+            "Skills listed include 'Understanding the main idea of a paragraph'",
+            "Page numbers 94, 95, 96, 97 shown",
+            "No explicit grade label, publisher, series code, or unit number visible on these pages",
+            "No table of contents or unit list visible on these pages, only module name shown",
+            "Filename suggests this could be related to grade 4 secondary material based on layout and content complexity",
+            "School level appears to be secondary based on vocabulary and grammar content (phrasal verbs, present continuous for arrangements)",
+            "'4' appears on top corner of first page - likely page number, not grade label. However the level of English suggests secondary level.",
+            "source code from filename: NTP3E",
+            "source code pattern suggests secondary: NTP3E",
+            "filename token ignored as ambiguous: 2A"
+          ]
+        },
+        "claimed_level": "Unknown",
+        "inferred_level": "P1",
+        "level_confidence": 1.0,
+        "level_evidence": [
+          {
+            "evidence": "Phonics",
+            "suggested_level": "P1",
+            "confidence": 0.75
+          }
+        ],
+        "consistency_issues": [],
+        "level_decision_trace": [
+          "filename token ignored as ambiguous: 2A",
+          "content evidence inferred level: P1"
+        ],
+        "total_units_detected": 1,
+        "document_unit_number": "10"
+      },
+      "units": [
+        {
+          "unit_title": "Document",
+          "grammar_points": [
+            "Adverbs of sequence",
+            "Using the simple present tense to talk about timetables and schedules",
+            "Using the present continuous tense to talk about arrangements and plans"
+          ],
+          "vocabulary_themes": [
+            "Words about travelling",
+            "At the airport",
+            "Phrasal verbs (related to transport and travelling)"
+          ],
+          "vocabulary_words": [
+            "accommodation",
+            "check in",
+            "jet lag",
+            "sightseeing",
+            "time zone",
+            "attractions",
+            "guided tour",
+            "motion sickness",
+            "take off",
+            "travel agency",
+            "baggage reclaim",
+            "boarding pass",
+            "check-in desk",
+            "direct flight",
+            "duty-free shops",
+            "hand luggage",
+            "passport",
+            "stopover",
+            "look forward to",
+            "set off",
+            "sleep over",
+            "take off",
+            "drop off",
+            "get away",
+            "get back",
+            "get off",
+            "get on"
+          ],
+          "language_skills": [
+            "Reading",
+            "Speaking",
+            "Writing",
+            "Listening",
+            "Phonics"
+          ],
+          "start_page": 1,
+          "end_page": 32,
+          "unit_number": ""
+        }
+      ]
+    },
+    {
+      "grade": "P4",
+      "source_file": "NTP3E_3BU5.pdf",
+      "document_analysis": {
+        "document_type": {
+          "document_type": "single_unit",
+          "evidence": [
+            "\"Module: Innovation and technology\" with sections READING, VOCABULARY, GRAMMAR, Warming up, Reading, Comprehension — suggests a single unit/chapter from a textbook or coursebook",
+            "Contains Text 1 Story (Chapter 1), Comprehension questions, and activities (Activity 1, Activity 2) that are self-contained within this section",
+            "Page numbers 2–5 indicate a contiguous short portion of a larger book, not a full textbook"
+          ]
+        },
+        "metadata": {
+          "explicit_grade_label": "",
+          "publisher": "",
+          "textbook_series": "",
+          "source_code": "NTP3E",
+          "semester_or_book": "",
+          "unit_number": "5",
+          "filename_grade_hint": "3B",
+          "filename_unit_hint": "5",
+          "school_level": "secondary",
+          "units_explicitly_listed": false,
+          "evidence": [
+            "Cover page says '5'",
+            "Cover page says 'Module: Innovation and technology' and 'Warming up'",
+            "Reading section heading",
+            "Table of contents-like structure with 'Reading', 'Comprehension' sections",
+            "Activity numbers (Activity 1, Activity 2) shown",
+            "Text 1, Text 2, Text 3 referenced in riddles activity",
+            "Chapter 1 heading in Text 1 story",
+            "Units/modules not explicitly numbered as 'Unit X' on these pages",
+            "Textbook appears to be for English/ESL learning with skills focus",
+            "Grade/level not explicitly stated on the provided pages",
+            "Publisher not shown on these pages",
+            "Series name not explicitly shown",
+            "Source code not shown",
+            "Semester/book number not shown",
+            "School level could be primary or secondary based on content complexity - unknown without further evidence",
+            "No unit number explicitly shown on cover/headers",
+            "No units list visible across these pages",
+            "Filename not available for hints",
+            "source code from filename: NTP3E",
+            "front matter term: argumentative",
+            "source code pattern suggests secondary: NTP3E",
+            "filename token ignored as ambiguous: 3B"
+          ]
+        },
+        "claimed_level": "Unknown",
+        "inferred_level": "P4",
+        "level_confidence": 0.6693548387096775,
+        "level_evidence": [
+          {
+            "evidence": "Comparative and superlative adverbs",
+            "suggested_level": "P4",
+            "confidence": 0.81
+          },
+          {
+            "evidence": "Comparative and superlative adverbs",
+            "suggested_level": "S1",
+            "confidence": 0.81
+          },
+          {
+            "evidence": "Comparative and superlative adverbs",
+            "suggested_level": "P4",
+            "confidence": 0.81
+          },
+          {
+            "evidence": "Comparative and superlative adverbs",
+            "suggested_level": "S1",
+            "confidence": 0.81
+          },
+          {
+            "evidence": "Phonics",
+            "suggested_level": "P1",
+            "confidence": 0.75
+          }
+        ],
+        "consistency_issues": [],
+        "level_decision_trace": [
+          "filename token ignored as ambiguous: 3B",
+          "content evidence inferred level: P4"
+        ],
+        "total_units_detected": 2,
+        "document_unit_number": "5"
+      },
+      "units": [
+        {
+          "unit_title": "What does the future hold?",
+          "grammar_points": [
+            "Passive voice",
+            "Future continuous tense",
+            "Comparative and superlative adverbs"
+          ],
+          "vocabulary_themes": [
+            "Future technologies",
+            "Talking about technology"
+          ],
+          "vocabulary_words": [],
+          "language_skills": [
+            "Reading",
+            "Vocabulary",
+            "Grammar",
+            "Listening for possibility",
+            "Concluding a presentation",
+            "Supporting arguments",
+            "Understanding homonyms",
+            "Following the development of a point of view or argument"
+          ],
+          "start_page": 1,
+          "end_page": 3,
+          "unit_number": ""
+        },
+        {
+          "unit_title": "Chapter 1",
+          "grammar_points": [
+            "Passive voice",
+            "Comparative and superlative adverbs",
+            "Future continuous tense"
+          ],
+          "vocabulary_themes": [
+            "Future technologies",
+            "Talking about technology",
+            "Understanding homonyms"
+          ],
+          "vocabulary_words": [
+            "3D printer",
+            "flying taxi",
+            "smart home",
+            "virtual reality",
+            "artificial intelligence",
+            "personal robot",
+            "space travel",
+            "adapt",
+            "advance",
+            "impact",
+            "productivity",
+            "quality of life",
+            "sophisticated",
+            "transform",
+            "debate",
+            "diagnose",
+            "out of hand",
+            "reorganize",
+            "glimpse",
+            "leisure",
+            "reality",
+            "sustainability"
+          ],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Listening",
+            "Phonics"
+          ],
+          "start_page": 4,
+          "end_page": 32,
+          "unit_number": ""
+        }
+      ]
+    },
+    {
+      "grade": "S1",
+      "source_file": "NTP3E_3BU6.pdf",
+      "document_analysis": {
+        "document_type": {
+          "document_type": "single_unit",
+          "evidence": [
+            "Module: Nature and environment",
+            "Warming up activities (True/False, skim/scan)",
+            "4 texts about environmental problems (encyclopedia entry, infographic, problem-solution essay, magazine article)",
+            "Comprehension questions following each text",
+            "Vocabulary and grammar sections listed (Conditional sentences, Gerunds, etc.)"
+          ]
+        },
+        "metadata": {
+          "explicit_grade_label": "",
+          "publisher": "",
+          "textbook_series": "",
+          "source_code": "NTP3E",
+          "semester_or_book": "",
+          "unit_number": "6",
+          "filename_grade_hint": "3B",
+          "filename_unit_hint": "6",
+          "school_level": "secondary",
+          "units_explicitly_listed": false,
+          "evidence": [
+            "Cover shows '6' (likely grade or level)",
+            "Module: Nature and environment",
+            "Skills list for the unit",
+            "Warming up activities on climate change",
+            "Texts about environmental problems",
+            "Reading passages on pages 36-40",
+            "Comprehension questions following texts",
+            "No explicit publisher name visible",
+            "No explicit textbook series shown",
+            "No unit number explicitly stated on cover/header",
+            "No semester_or_book information",
+            "No source code visible",
+            "No grade label like 'Primary', 'P3', etc.",
+            "source code from filename: NTP3E",
+            "source code pattern suggests secondary: NTP3E",
+            "filename token ignored as ambiguous: 3B"
+          ]
+        },
+        "claimed_level": "Unknown",
+        "inferred_level": "S1",
+        "level_confidence": 0.5236842105263158,
+        "level_evidence": [
+          {
+            "evidence": "Conditional sentences about unfulfilled past situations (type 3)",
+            "suggested_level": "S1",
+            "confidence": 0.9100000000000001
+          },
+          {
+            "evidence": "Environmental problems",
+            "suggested_level": "P4",
+            "confidence": 0.75
+          },
+          {
+            "evidence": "Phonics",
+            "suggested_level": "P1",
+            "confidence": 0.75
+          }
+        ],
+        "consistency_issues": [
+          "Inferred level does not align with cross-unit grammar signals."
+        ],
+        "level_decision_trace": [
+          "filename token ignored as ambiguous: 3B",
+          "content evidence inferred level: S1",
+          "Inferred level does not align with cross-unit grammar signals."
+        ],
+        "total_units_detected": 1,
+        "document_unit_number": "6"
+      },
+      "units": [
+        {
+          "unit_title": "A climate emergency",
+          "grammar_points": [
+            "Conditional sentences about unfulfilled past situations (type 3)",
+            "Using if only/wish",
+            "Gerunds and to-infinitives"
+          ],
+          "vocabulary_themes": [
+            "Environmental problems",
+            "Sustainable living"
+          ],
+          "vocabulary_words": [],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Listening",
+            "Phonics"
+          ],
+          "start_page": 1,
+          "end_page": 32,
+          "unit_number": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "grade": "P6",
+  "source_file": "NTP3E_2AU1.pdf",
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "The snippet focuses on a single module/unit titled '1 Let's go shopping!' with a specific theme (shopping), includes vocabulary (Types of shops, Words about shopping), grammar topics (Comparative and superlative adjectives, Conditional sentences type 1), and skills (Identifying opinions and preferences, Listening for similarities and differences). It includes reading passages, activities (Activity 1, Activity 2), and comprehension questions all within this single unit.",
+        "The content is self-contained with a 'Module: Teenage life' label but is presented as one coherent unit with warming up, reading, and comprehension sections."
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "semester_or_book": "",
+      "school_level": "secondary",
+      "units_explicitly_listed": true,
+      "evidence": [
+        "Module title 'Teenage life' suggests secondary level (teenage = secondary school age)",
+        "Topics like shopping, comparative/superlative grammar, and reading skills about opinions/preferences are typical for secondary ESL textbooks",
+        "Unit/module titled 'Teenage life' is explicitly visible at the top",
+        "The content layout, discussion forum texts, and comprehension activity format are consistent with secondary-level English textbooks"
+      ]
+    },
+    "inferred_level": "P6",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Conditional sentences about possible situations (type 1)",
+        "suggested_level": "P6",
+        "confidence": 0.7
+      }
+    ],
+    "consistency_issues": []
+  },
+  "extractions": [
+    {
+      "unit_title": "Let’s go shopping!",
+      "grammar_points": [
+        "Comparative and superlative adjectives",
+        "Conditional sentences about possible situations (type 1)",
+        "Making comparisons"
+      ],
+      "vocabulary_themes": [
+        "Types of shops",
+        "Words about shopping"
+      ],
+      "vocabulary_words": [
+        "bakery",
+        "convenience store",
+        "drugstore",
+        "florist's",
+        "sports shop",
+        "boutique",
+        "department store",
+        "electronics shop",
+        "jewellery shop",
+        "supermarket",
+        "checkout",
+        "credit card",
+        "delivery",
+        "discount",
+        "exchange",
+        "promotion",
+        "receipt",
+        "return",
+        "self-service",
+        "shopping cart"
+      ],
+      "language_skills": [
+        "Reading",
+        "Listening",
+        "Speaking",
+        "Writing"
+      ],
+      "start_page": 1,
+      "end_page": 28
+    }
+  ]
+}

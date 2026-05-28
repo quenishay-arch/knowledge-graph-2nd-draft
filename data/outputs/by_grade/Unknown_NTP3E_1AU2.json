@@ -1,0 +1,96 @@
+{
+  "grade": "Unknown",
+  "source_file": "NTP3E_1AU2.pdf",
+  "document_unit_number": "2",
+  "total_units_detected": 1,
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Study, school life and work",
+        "The snippet includes a complete module with Reading, Vocabulary, Grammar, and Skills sections centered around a single theme ('No place like school').",
+        "It contains Warming up, Before you read, Reading, and Comprehension sections within one module."
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "2",
+      "filename_grade_hint": "1A",
+      "filename_unit_hint": "2",
+      "school_level": "primary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Module: Study, school life and work",
+        "Poem, Vlog transcript, Article for Reading section",
+        "School places and facilities vocabulary",
+        "source code from filename: NTP3E",
+        "filename token ignored as ambiguous: 1A"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "Unknown",
+    "level_confidence": 0.0,
+    "level_evidence": [],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1A"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "2"
+  },
+  "extractions": [
+    {
+      "unit_title": "No place like school",
+      "grammar_points": [
+        "Present continuous tense",
+        "There is and There are",
+        "Wh-questions",
+        "Prepositions of place"
+      ],
+      "vocabulary_themes": [
+        "School places and facilities",
+        "Subjects and school clubs"
+      ],
+      "vocabulary_words": [
+        "canteen",
+        "computer room",
+        "cookery room",
+        "general office",
+        "gym",
+        "library",
+        "outdoor playground",
+        "school hall",
+        "science lab",
+        "tuck shop",
+        "Astronomy Club",
+        "Chess Club",
+        "Drama Club",
+        "Environment Club",
+        "ICT",
+        "Maths",
+        "PE",
+        "Photography Club",
+        "Science",
+        "Visual Arts"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Locating specific information",
+        "Listening and labelling a floor plan",
+        "Intonation of Wh-questions and Yes/No questions",
+        "Engaging the audience",
+        "Using a dictionary"
+      ],
+      "start_page": 1,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}

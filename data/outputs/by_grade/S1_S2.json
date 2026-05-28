@@ -1,0 +1,200 @@
+{
+  "grade": "S1",
+  "source_file": "S2.pdf",
+  "document_unit_number": "",
+  "total_units_detected": 1,
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Module: Teenage life",
+        "Table of Contents for a single unit: 'Let's go shopping!'",
+        "Contains a single learning module with Reading, Vocabulary, Grammar, and Skills sections",
+        "Contains activities like 'Activity 1' and 'Activity 2' within one coherent unit"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "S2",
+      "semester_or_book": "",
+      "unit_number": "",
+      "filename_grade_hint": "",
+      "filename_unit_hint": "",
+      "school_level": "secondary",
+      "units_explicitly_listed": true,
+      "evidence": [
+        "Module: Teenage life (module listed on content page)",
+        "Topics cover grammar like comparative/superlative adjectives and conditional sentences (type 1) typical of secondary ESL",
+        "Unit/module list shown at top: 'Module: Teenage life' with Reading, Vocabulary, Grammar, Skills sections",
+        "Units_explicitly_listed: true because Module: Teenage life and its sub-skills are listed",
+        "source code from filename: S2"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "S1",
+    "level_confidence": 0.41904761904761906,
+    "level_evidence": [
+      {
+        "evidence": "Comparative and superlative adjectives",
+        "suggested_level": "P4",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Comparative and superlative adjectives",
+        "suggested_level": "S1",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Conditional sentences about possible situations (type 1)",
+        "suggested_level": "S1",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Past continuous tense",
+        "suggested_level": "S2",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Conditional sentences about facts (type 0)",
+        "suggested_level": "S1",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Conditional sentences about unreal situations (type 2)",
+        "suggested_level": "S1",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Using persuasive language",
+        "suggested_level": "P5",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Understanding the main idea of a paragraph",
+        "suggested_level": "P3",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Paraphrasing and summarizing paragraphs",
+        "suggested_level": "P3",
+        "confidence": 0.7
+      }
+    ],
+    "consistency_issues": [
+      "Inferred level does not align with cross-unit grammar signals."
+    ],
+    "level_decision_trace": [
+      "content evidence inferred level: S1",
+      "Inferred level does not align with cross-unit grammar signals."
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": ""
+  },
+  "extractions": [
+    {
+      "unit_title": "Document",
+      "grammar_points": [
+        "Comparative and superlative adjectives",
+        "Conditional sentences about possible situations (type 1)",
+        "Making comparisons",
+        "Past continuous tense",
+        "Connectives of reason: as, because and since",
+        "Connectives of result: so, therefore and as a result",
+        "Present perfect tense",
+        "Conditional sentences about facts (type 0)",
+        "Adverbs of degree",
+        "Adverbs of sequence",
+        "Using the simple present tense to talk about timetables and schedules",
+        "Using the present continuous tense to talk about arrangements and plans",
+        "Passive voice",
+        "Question tags",
+        "Using adjectives to express feelings and opinions",
+        "Defining relative clauses",
+        "Non-defining relative clauses",
+        "Using would rather … (than) and prefer … (to)",
+        "Using be used to and used to",
+        "Wh-words and to-infinitives",
+        "Reporting orders, requests and advice",
+        "Using can, may, might and could to talk about possibility",
+        "Nouns with and without articles",
+        "Conditional sentences about unreal situations (type 2)"
+      ],
+      "vocabulary_themes": [
+        "Types of shops",
+        "Words about shopping",
+        "Types of media",
+        "Words related to social media",
+        "Health advice",
+        "Talking about food and nutrition",
+        "Words about travelling",
+        "At the airport",
+        "Endangered animals",
+        "Threats to wildlife",
+        "Problems with appearance",
+        "Describing clothes",
+        "Mysterious settings",
+        "Beings with unusual powers",
+        "Positive attitudes and characteristics",
+        "Idioms about positivity"
+      ],
+      "vocabulary_words": [],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics",
+        "Identifying opinions and preferences",
+        "Listening for similarities and differences",
+        "Using word stress",
+        "Using persuasive language",
+        "Using collocations about shopping",
+        "Understanding the connection between ideas",
+        "Listening for cause and effect",
+        "Expanding on ideas with explanations and details",
+        "Writing an interesting lead-in",
+        "Identifying root words",
+        "Identifying what a reference word refers to",
+        "Listening for problems and solutions",
+        "Making comments",
+        "Starting a presentation effectively",
+        "British and American English",
+        "Understanding the main idea of a paragraph",
+        "Listening for options",
+        "Talking about personal experiences",
+        "Using informal language",
+        "Using phrasal verbs (related to transport and travelling)",
+        "Understanding simile, metaphor, personification, rhyme and alliteration",
+        "Listening for main ideas",
+        "Organizing a presentation",
+        "Using emotive language",
+        "Using the prefixes il-, im- and ir-",
+        "Paraphrasing and summarizing paragraphs",
+        "Listening for instructions",
+        "Pronouncing vowels",
+        "Writing clearly and concisely",
+        "Using the suffixes -er, -or and -ist",
+        "Understanding setting, tone and atmosphere",
+        "Predicting the likely development of a topic",
+        "Pronouncing consonants",
+        "Creating suspense",
+        "Understanding antonyms",
+        "Predicting content",
+        "Completing a combined task",
+        "Agreeing and disagreeing",
+        "Writing topic sentences",
+        "Using the suffixes -ion, -ment and -ance/-ence"
+      ],
+      "start_page": 1,
+      "end_page": 240,
+      "unit_number": ""
+    }
+  ]
+}

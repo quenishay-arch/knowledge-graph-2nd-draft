@@ -1,0 +1,134 @@
+{
+  "grade": "P2",
+  "source_file": "p5b.pdf",
+  "document_analysis": {
+    "document_type": {
+      "document_type": "full_textbook",
+      "evidence": [
+        "The publication is titled 'Open English, Primary 1–6' and includes student books across multiple units",
+        "Contents lists Units 1–2 covering a full module 'Places and activities' with vocabulary, language structures, text types, main tasks, and phonics",
+        "Includes appendices: Self-assessment, How to make suggestions, Vocabulary list, Useful web links, Suggested reading list",
+        "Includes multiple units (Unit 1 International food fair, Unit 2 More places to see in Hong Kong) spanning pages 1–20"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "Primary Five",
+      "publisher": "Hong Kong Metropolitan University",
+      "textbook_series": "Open English",
+      "semester_or_book": "5B",
+      "school_level": "primary",
+      "units_explicitly_listed": true,
+      "evidence": [
+        "Cover states: '5B' and 'PRIMARY FIVE'",
+        "Publisher identified as 'Hong Kong Metropolitan University'",
+        "Textbook series is 'Open English, Primary 1–6'",
+        "5B indicates semester/book B for Primary 5",
+        "Cover shows 'Places and activities' with Units 1-2 listed",
+        "Table of Contents explicitly lists Units 1 and 2 with page numbers"
+      ]
+    },
+    "inferred_level": "P2",
+    "level_confidence": 0.7,
+    "level_evidence": [
+      {
+        "evidence": "Use the passive voice in the simple present tense",
+        "suggested_level": "P2",
+        "confidence": 0.7
+      },
+      {
+        "evidence": "Use the passive voice in the simple present tense",
+        "suggested_level": "P5",
+        "confidence": 0.7
+      }
+    ],
+    "consistency_issues": []
+  },
+  "extractions": [
+    {
+      "unit_title": "Unit 1\t International food fair",
+      "grammar_points": [
+        "Use the passive voice in the simple present tense",
+        "Use formulaic expressions to make suggestions",
+        "Use 'too few', 'too little', 'enough', 'too many' and 'too much' to talk about things in different quantities"
+      ],
+      "vocabulary_themes": [
+        "countries and nationalities",
+        "popular dishes from various countries"
+      ],
+      "vocabulary_words": [
+        "satay",
+        "kimchi",
+        "tempura",
+        "dip",
+        "deep-fry"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 1,
+      "end_page": 29
+    },
+    {
+      "unit_title": "Unit 1",
+      "grammar_points": [],
+      "vocabulary_themes": [],
+      "vocabulary_words": [
+        "Korea",
+        "Korean",
+        "Indonesia",
+        "Indonesian",
+        "Japan",
+        "Japanese",
+        "kimchi",
+        "tempura",
+        "satay and peanut sauce",
+        "dip",
+        "deep-fry",
+        "see the light show",
+        "ride on the Hong Kong Observation Wheel",
+        "pray in a temple",
+        "visit a museum",
+        "see an art exhibition",
+        "watch a Chinese opera show",
+        "visit a walled village",
+        "take photos of the Clock Tower"
+      ],
+      "language_skills": [
+        "Vocabulary list",
+        "Suggested reading list",
+        "Useful web links"
+      ],
+      "start_page": 30,
+      "end_page": 30
+    },
+    {
+      "unit_title": "Unit 1",
+      "grammar_points": [],
+      "vocabulary_themes": [],
+      "vocabulary_words": [],
+      "language_skills": [
+        "Listening",
+        "Phonics",
+        "Reading"
+      ],
+      "start_page": 31,
+      "end_page": 31
+    },
+    {
+      "unit_title": "Unit 2",
+      "grammar_points": [],
+      "vocabulary_themes": [],
+      "vocabulary_words": [],
+      "language_skills": [
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 32,
+      "end_page": 34
+    }
+  ]
+}

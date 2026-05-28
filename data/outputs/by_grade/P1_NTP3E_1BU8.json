@@ -1,0 +1,256 @@
+{
+  "grade": "P1",
+  "source_file": "NTP3E_1BU8.pdf",
+  "document_unit_number": "8",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 29,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 30,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 31,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 32,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 32,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "Pages 94-97 covering a complete module/unit 'Teenage life' with sections like Warming up, Before you read, Reading, Comprehension",
+        "Includes a table of contents style listing for the module: 'Module: Teenage life' with reading, vocabulary, and grammar subsections",
+        "Contains lesson activities (Activity 1, 2, 3) and specific skill focus 'Identifying feelings'"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "8",
+      "filename_grade_hint": "1B",
+      "filename_unit_hint": "8",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Cover shows 'Module: Teenage life'",
+        "Page 94 shows '8' and 'SKILLS' list",
+        "Table of contents shows 'Teenage problems' as module",
+        "No explicit grade label found",
+        "No explicit publisher found",
+        "No textbook series name found",
+        "No source code found",
+        "No semester/book info found",
+        "No unit number explicitly shown",
+        "Unit/module list is visible: Module 'Teenage life' with sub-sections Reading, Vocabulary, Grammar, Warming up, etc.",
+        "source code from filename: NTP3E",
+        "front matter term: teenage",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 1B"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P1",
+    "level_confidence": 1.0,
+    "level_evidence": [
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1B",
+      "content evidence inferred level: P1"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "8"
+  },
+  "extractions": [
+    {
+      "unit_title": "Document",
+      "grammar_points": [
+        "Giving advice and making suggestions",
+        "Using too much, too many, too little, too few and enough",
+        "Reflexive pronouns",
+        "Using the prefixes dis-, in- and un-"
+      ],
+      "vocabulary_themes": [
+        "Teenage problems",
+        "Emotions"
+      ],
+      "vocabulary_words": [
+        "bullying",
+        "feeling lonely",
+        "peer pressure",
+        "toxic friendship",
+        "exam stress",
+        "mood changes",
+        "strict parents",
+        "worries about appearance",
+        "depressed",
+        "frustrated",
+        "jealous",
+        "satisfied",
+        "embarrassed",
+        "guilty",
+        "relaxed",
+        "stressed",
+        "guilty",
+        "uncomfortable",
+        "stressed"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Identifying feelings",
+        "Listening for feelings",
+        "Giving advice",
+        "Backing up your suggestions and advice",
+        "Phonics",
+        "Using the prefixes dis-, in- and un-",
+        "Reading skill: Identifying feelings",
+        "Listening skill: Listening for feelings",
+        "Speaking skill: Giving advice",
+        "Writing skill: Backing up your suggestions and advice",
+        "Vocabulary building skill: Using the prefixes dis-, in- and un-"
+      ],
+      "start_page": 1,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}

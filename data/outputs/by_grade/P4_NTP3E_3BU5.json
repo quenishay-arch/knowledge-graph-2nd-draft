@@ -1,0 +1,309 @@
+{
+  "grade": "P4",
+  "source_file": "NTP3E_3BU5.pdf",
+  "document_unit_number": "5",
+  "total_units_detected": 2,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "unit_divider"
+    },
+    {
+      "page_number": 6,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 29,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 30,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 31,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 32,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Segment 1",
+      "start_page": 1,
+      "end_page": 3,
+      "boundary_source": "heading"
+    },
+    {
+      "unit_title": "Chapter 1",
+      "start_page": 4,
+      "end_page": 32,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "single_unit",
+      "evidence": [
+        "\"Module: Innovation and technology\" with sections READING, VOCABULARY, GRAMMAR, Warming up, Reading, Comprehension — suggests a single unit/chapter from a textbook or coursebook",
+        "Contains Text 1 Story (Chapter 1), Comprehension questions, and activities (Activity 1, Activity 2) that are self-contained within this section",
+        "Page numbers 2–5 indicate a contiguous short portion of a larger book, not a full textbook"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "5",
+      "filename_grade_hint": "3B",
+      "filename_unit_hint": "5",
+      "school_level": "secondary",
+      "units_explicitly_listed": false,
+      "evidence": [
+        "Cover page says '5'",
+        "Cover page says 'Module: Innovation and technology' and 'Warming up'",
+        "Reading section heading",
+        "Table of contents-like structure with 'Reading', 'Comprehension' sections",
+        "Activity numbers (Activity 1, Activity 2) shown",
+        "Text 1, Text 2, Text 3 referenced in riddles activity",
+        "Chapter 1 heading in Text 1 story",
+        "Units/modules not explicitly numbered as 'Unit X' on these pages",
+        "Textbook appears to be for English/ESL learning with skills focus",
+        "Grade/level not explicitly stated on the provided pages",
+        "Publisher not shown on these pages",
+        "Series name not explicitly shown",
+        "Source code not shown",
+        "Semester/book number not shown",
+        "School level could be primary or secondary based on content complexity - unknown without further evidence",
+        "No unit number explicitly shown on cover/headers",
+        "No units list visible across these pages",
+        "Filename not available for hints",
+        "source code from filename: NTP3E",
+        "front matter term: argumentative",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 3B"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P4",
+    "level_confidence": 0.6693548387096775,
+    "level_evidence": [
+      {
+        "evidence": "Comparative and superlative adverbs",
+        "suggested_level": "P4",
+        "confidence": 0.81
+      },
+      {
+        "evidence": "Comparative and superlative adverbs",
+        "suggested_level": "S1",
+        "confidence": 0.81
+      },
+      {
+        "evidence": "Comparative and superlative adverbs",
+        "suggested_level": "P4",
+        "confidence": 0.81
+      },
+      {
+        "evidence": "Comparative and superlative adverbs",
+        "suggested_level": "S1",
+        "confidence": 0.81
+      },
+      {
+        "evidence": "Phonics",
+        "suggested_level": "P1",
+        "confidence": 0.75
+      }
+    ],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 3B",
+      "content evidence inferred level: P4"
+    ],
+    "total_units_detected": 2,
+    "document_unit_number": "5"
+  },
+  "extractions": [
+    {
+      "unit_title": "What does the future hold?",
+      "grammar_points": [
+        "Passive voice",
+        "Future continuous tense",
+        "Comparative and superlative adverbs"
+      ],
+      "vocabulary_themes": [
+        "Future technologies",
+        "Talking about technology"
+      ],
+      "vocabulary_words": [],
+      "language_skills": [
+        "Reading",
+        "Vocabulary",
+        "Grammar",
+        "Listening for possibility",
+        "Concluding a presentation",
+        "Supporting arguments",
+        "Understanding homonyms",
+        "Following the development of a point of view or argument"
+      ],
+      "start_page": 1,
+      "end_page": 3,
+      "unit_number": ""
+    },
+    {
+      "unit_title": "Chapter 1",
+      "grammar_points": [
+        "Passive voice",
+        "Comparative and superlative adverbs",
+        "Future continuous tense"
+      ],
+      "vocabulary_themes": [
+        "Future technologies",
+        "Talking about technology",
+        "Understanding homonyms"
+      ],
+      "vocabulary_words": [
+        "3D printer",
+        "flying taxi",
+        "smart home",
+        "virtual reality",
+        "artificial intelligence",
+        "personal robot",
+        "space travel",
+        "adapt",
+        "advance",
+        "impact",
+        "productivity",
+        "quality of life",
+        "sophisticated",
+        "transform",
+        "debate",
+        "diagnose",
+        "out of hand",
+        "reorganize",
+        "glimpse",
+        "leisure",
+        "reality",
+        "sustainability"
+      ],
+      "language_skills": [
+        "Reading",
+        "Writing",
+        "Speaking",
+        "Listening",
+        "Phonics"
+      ],
+      "start_page": 4,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "grade": "P3",
+  "source_file": "NTP3E_1BU6.pdf",
+  "document_unit_number": "6",
+  "total_units_detected": 1,
+  "toc_unit_count": 0,
+  "page_types": [
+    {
+      "page_number": 1,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 2,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 3,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 4,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 5,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 6,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 7,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 8,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 9,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 10,
+      "page_type": "exercise_page"
+    },
+    {
+      "page_number": 11,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 12,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 13,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 14,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 15,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 16,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 17,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 18,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 19,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 20,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 21,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 22,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 23,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 24,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 25,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 26,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 27,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 28,
+      "page_type": "vocabulary_page"
+    },
+    {
+      "page_number": 29,
+      "page_type": "content_page"
+    },
+    {
+      "page_number": 30,
+      "page_type": "cover_page"
+    },
+    {
+      "page_number": 31,
+      "page_type": "grammar_page"
+    },
+    {
+      "page_number": 32,
+      "page_type": "content_page"
+    }
+  ],
+  "unit_hierarchy": [
+    {
+      "unit_title": "Document",
+      "start_page": 1,
+      "end_page": 32,
+      "boundary_source": "heading"
+    }
+  ],
+  "document_analysis": {
+    "document_type": {
+      "document_type": "full_textbook",
+      "evidence": [
+        "Module structure: 'Module: Leisure and entertainment'",
+        "Includes multiple reading texts: 'Text 1 Poster', 'Text 2', 'Text 3'",
+        "Includes skills sections: 'Reading skill: Following the order of events'",
+        "Includes vocabulary and grammar sections: 'VOCABULARY • Sports equipment and facilities • People in sports', 'GRAMMAR • Adjectives ending in -ed and -ing'",
+        "Includes multiple activities across several pages (30-33)",
+        "Contains 'Warming up' and 'Comprehension' sections typical of a textbook"
+      ]
+    },
+    "metadata": {
+      "explicit_grade_label": "",
+      "publisher": "",
+      "textbook_series": "",
+      "source_code": "NTP3E",
+      "semester_or_book": "",
+      "unit_number": "6",
+      "filename_grade_hint": "1B",
+      "filename_unit_hint": "6",
+      "school_level": "secondary",
+      "units_explicitly_listed": true,
+      "evidence": [
+        "Unit 6 visible on cover/page header",
+        "Module: Leisure and entertainment shown",
+        "Unit number 6 explicitly printed",
+        "Table of contents shows unit structure with Reading, Vocabulary, Grammar sections",
+        "source code from filename: NTP3E",
+        "source code pattern suggests secondary: NTP3E",
+        "filename token ignored as ambiguous: 1B"
+      ]
+    },
+    "claimed_level": "Unknown",
+    "inferred_level": "P3",
+    "level_confidence": 0.2,
+    "level_evidence": [],
+    "consistency_issues": [],
+    "level_decision_trace": [
+      "filename token ignored as ambiguous: 1B",
+      "content evidence inferred level: P3"
+    ],
+    "total_units_detected": 1,
+    "document_unit_number": "6"
+  },
+  "extractions": [
+    {
+      "unit_title": "Get moving",
+      "grammar_points": [
+        "Adjectives ending in -ed and -ing",
+        "Possessive adjectives and possessive pronouns",
+        "Possessive form",
+        "Adverbs of manner"
+      ],
+      "vocabulary_themes": [
+        "Sports equipment and facilities",
+        "People in sports"
+      ],
+      "vocabulary_words": [
+        "bat",
+        "goal",
+        "mat",
+        "pitch",
+        "running track",
+        "court",
+        "ice rink",
+        "net",
+        "racket",
+        "swimming pool",
+        "athlete",
+        "champion",
+        "leader",
+        "player",
+        "referee",
+        "coach",
+        "competitor",
+        "opponent",
+        "record holder",
+        "spectator"
+      ],
+      "language_skills": [
+        "Reading",
+        "Listening",
+        "Speaking",
+        "Writing"
+      ],
+      "start_page": 1,
+      "end_page": 32,
+      "unit_number": ""
+    }
+  ]
+}
